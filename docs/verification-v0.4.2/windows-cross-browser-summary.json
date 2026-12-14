@@ -1,0 +1,100 @@
+{
+  "ciRunId": 49311344513,
+  "ciJobId": 151730730110,
+  "ciRunUrl": "https://github.com/mehmetsolakedu/activation-energy-studio/actions/runs/49311344513",
+  "runnerImage": "windows-2025-vs2026 (Microsoft Windows Server 2025 10.0.26100 Datacenter x64)",
+  "htmlSha256": "788fedd516d0d351dea5a99008bd8e571e88eeeedea43cc67260707f17c3be1f",
+  "htmlBytes": 2565720,
+  "executedAt": "2026-12-14T14:41:17.080Z",
+  "platform": "win32",
+  "osType": "Windows_NT",
+  "osRelease": "10.0.26100",
+  "arch": "x64",
+  "nodeVersion": "v22.23.5",
+  "allExternalRequestsZero": true,
+  "allConsoleErrorsZero": true,
+  "oakCanonicalJsonIdenticalAcrossEngines": false,
+  "oakCsvIdenticalAcrossEngines": false,
+  "rhubarbCanonicalJsonIdenticalAcrossEngines": false,
+  "rhubarbCsvIdenticalAcrossEngines": false,
+  "runs": [
+    {
+      "label": "windows_edge",
+      "releaseChannel": "Microsoft Edge Stable (Windows x64 msedge channel)",
+      "browserVersion": "158.0.4370.61",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "externalRequestCount": 0,
+      "externalRequests": [],
+      "consoleErrorCount": 0,
+      "consoleErrors": [],
+      "selfTestStatus": "PASS",
+      "directXlsxUpload": {
+        "hasFilename": true,
+        "hasSheetName": true,
+        "resultCount": 64
+      },
+      "oak": {
+        "appVersion": "0.4.2",
+        "maximumRelativeHalfWidth": 0.5,
+        "resultCount": 51,
+        "dispositions": {
+          "REPORTABLE_WITH_CAUTION": 51
+        },
+        "canonicalJsonSha256": "98114d96da64a325af00b8bd635fdae709b44548a31176b09df28548bb5acd96",
+        "csvSha256": "c628fce7c6431057b1d66fab29d79a0ca09073d48c05d380260e5b3819300e69",
+        "pdfBytes": 372770
+      },
+      "rhubarb": {
+        "appVersion": "0.4.2",
+        "maximumRelativeHalfWidth": 0.5,
+        "resultCount": 64,
+        "dispositions": {
+          "CALCULATED_UNRELIABLE": 62,
+          "REPORTABLE_WITH_CAUTION": 2
+        },
+        "canonicalJsonSha256": "00462dd02f714c3515afe36db3c48f4953349baf2b19e3b79c03a86cfb04ff12",
+        "csvSha256": "198dccd711e9ca06a8da8975df28e42c863c0abe4b61cdbc835acfc085b2f9e5",
+        "pdfBytes": 415216
+      }
+    },
+    {
+      "label": "windows_firefox",
+      "releaseChannel": "Mozilla Firefox (Playwright bundled build, Windows x64)",
+      "browserVersion": "137.0",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:137.0) Gecko/20100101 Firefox/137.0",
+      "externalRequestCount": 0,
+      "externalRequests": [],
+      "consoleErrorCount": 0,
+      "consoleErrors": [],
+      "selfTestStatus": "PASS",
+      "directXlsxUpload": {
+        "hasFilename": true,
+        "hasSheetName": true,
+        "resultCount": 64
+      },
+      "oak": {
+        "appVersion": "0.4.2",
+        "maximumRelativeHalfWidth": 0.5,
+        "resultCount": 51,
+        "dispositions": {
+          "REPORTABLE_WITH_CAUTION": 51
+        },
+        "canonicalJsonSha256": "dcdc887ab7a372c16038c62ff980fe449f7d7a75ffbb7c0886e88e3bd1ca7a2a",
+        "csvSha256": "c0a4ead19ccdf571150f2452f55992b312666dd6330128f6413130dcf2cc1f08",
+        "pdfBytes": 372775
+      },
+      "rhubarb": {
+        "appVersion": "0.4.2",
+        "maximumRelativeHalfWidth": 0.5,
+        "resultCount": 64,
+        "dispositions": {
+          "CALCULATED_UNRELIABLE": 62,
+          "REPORTABLE_WITH_CAUTION": 2
+        },
+        "canonicalJsonSha256": "779874aef76403b95043940d10b23778d630904eca28355cd4aed95fe2925cb6",
+        "csvSha256": "d6ced2c5980cf35757a035779f557ccf7ec76a882e6b15836a1c17c949190033",
+        "pdfBytes": 415219
+      }
+    }
+  ]
+}
