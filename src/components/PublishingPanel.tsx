@@ -1,5 +1,5 @@
 export const ACTIVATION_ENERGY_STUDIO_CITATION =
-  'Solak, M. (2026). Activation Energy Studio (Version 0.4.1) [Computer software].';
+  'Solak, M. (2026). Activation Energy Studio (Version 0.4.2) [Computer software].';
 
 interface TemplateLink {
   href: string;
@@ -38,13 +38,13 @@ export function PublishingPanel() {
             {'Publication and download'}
           </p>
           <h2 id="publishing-panel-title">
-            {'Activation Energy Studio v0.4.1'}
+            {'Activation Energy Studio v0.4.2'}
           </h2>
           <p>
             {'Move from an example to a scientifically bounded report in five minutes, or retain the offline package locally.'}
           </p>
         </div>
-        <span className="status-pill ok">v0.4.1 · Open-source release</span>
+        <span className="status-pill ok">v0.4.2 · Open-source release</span>
       </div>
 
       <div className="publishing-panel-body">
@@ -102,11 +102,11 @@ export function PublishingPanel() {
               className="primary-button"
               data-testid="download-offline-html"
               download
-              href="./Activation-Energy-Studio-v0.4.1.html"
+              href="./Activation-Energy-Studio-v0.4.2.html"
             >
               {'Download offline HTML'}
             </a>
-            <code>Activation-Energy-Studio-v0.4.1.html</code>
+            <code>Activation-Energy-Studio-v0.4.2.html</code>
           </div>
           <p className="publishing-build-note">
             {'To reproduce it from the source package, run'}{' '}
@@ -160,11 +160,11 @@ export function PublishingPanel() {
           </section>
 
           <section aria-labelledby="release-notes-title" className="publishing-section">
-            <h3 id="release-notes-title">{'v0.4.1 release notes'}</h3>
+            <h3 id="release-notes-title">{'v0.4.2 release notes'}</h3>
             <p>
-              {'Interval-based unreliability screening (confidence intervals reaching or crossing zero), ICTAC integral-method variable-Ea systematic-error warnings, nonuniform three-point finite-difference derivatives, hardened XLSX ingestion, and multistep ODE disposition verification.'}
+              {'Adds the configurable 50% relative 95% confidence-interval half-width precision gate (ACTIVATION_ENERGY_CI_HALF_WIDTH_EXCEEDED), expands RK4 kinetic-model, threshold-robustness, noise-sensitivity, and pICNIK benchmarks, and adds cross-OS Windows and macOS browser verification.'}
             </p>
-            <a href="./RELEASE_NOTES_v0.4.1.md">{'Full release notes'}</a>
+            <a href="./RELEASE_NOTES_v0.4.2.md">{'Full release notes'}</a>
           </section>
 
           <section aria-labelledby="support-title" className="publishing-section publishing-support">
@@ -186,7 +186,7 @@ export function PublishingPanel() {
         </div>
 
         <p className="publishing-boundary">
-          {'Activation Energy Studio v0.4.1 is open-source research software; reported apparent activation energies are conditional on sample, atmosphere, stage, method, and experimental context.'}
+          {'Activation Energy Studio v0.4.2 is open-source research software; reported apparent activation energies are conditional on sample, atmosphere, stage, method, and experimental context.'}
         </p>
       </div>
     </section>

@@ -69,6 +69,7 @@ const DEFAULT_ALPHA_START = '0.10';
 const DEFAULT_ALPHA_END = '0.90';
 const DEFAULT_ALPHA_STEP = '0.10';
 const DEFAULT_MIN_R2_WARNING = '0.98';
+const DEFAULT_MAX_CI_HALF_WIDTH = '0.50';
 const DEFAULT_METHODS: readonly IsoConversionalMethod[] = [
   'FWO',
   'KAS',
@@ -228,6 +229,7 @@ export default function App() {
   ]);
   const [includeKissinger, setIncludeKissinger] = useState(true);
   const [minR2Warning, setMinR2Warning] = useState(DEFAULT_MIN_R2_WARNING);
+  const [maxCiHalfWidth, setMaxCiHalfWidth] = useState(DEFAULT_MAX_CI_HALF_WIDTH);
   const [interpretationConfirmed, setInterpretationConfirmed] = useState(false);
   const [adapterIssues, setAdapterIssues] = useState<AdapterDiagnostic[]>([]);
   const [selectionIssues, setSelectionIssues] = useState<DisplayDiagnostic[]>([]);
@@ -235,7 +237,7 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.lang = 'en';
-    document.title = 'Activation Energy Studio v0.4.1';
+    document.title = 'Activation Energy Studio v0.4.2';
   }, []);
 
   const stageWindowInput = useMemo(
@@ -262,6 +264,11 @@ export default function App() {
     minR2Value !== undefined
     && minR2Value >= 0
     && minR2Value <= 1;
+  const maxCiHalfWidthValue = numeric(maxCiHalfWidth);
+  const maxCiHalfWidthValid =
+    maxCiHalfWidthValue !== undefined
+    && maxCiHalfWidthValue > 0
+    && maxCiHalfWidthValue <= 1;
   const wideProjectionStale = useMemo(() => {
     if (alphaGrid.status !== 'valid' || ingestion?.status !== 'ready') return false;
     return mappingOptions.some((options) => (
@@ -305,14 +312,15 @@ export default function App() {
   ) ?? 0;
   const scientificDisposition = useMemo(
     () => (
-      analysis && alphaGrid.status === 'valid' && minR2Valid
+      analysis && alphaGrid.status === 'valid' && minR2Valid && maxCiHalfWidthValid
         ? assessScientificDisposition(analysis, {
             alphaGrid: alphaGrid.values,
             minimumReportableR2: minR2Value,
+            maximumRelativeHalfWidth: maxCiHalfWidthValue,
           })
         : null
     ),
-    [alphaGrid, analysis, minR2Valid, minR2Value],
+    [alphaGrid, analysis, maxCiHalfWidthValid, maxCiHalfWidthValue, minR2Valid, minR2Value],
   );
   const visibleResultRows = useMemo(() => {
     if (!analysis) return [];
@@ -322,9 +330,10 @@ export default function App() {
       {
         ...(alphaGrid.status === 'valid' ? { alphaGrid: alphaGrid.values } : {}),
         ...(minR2Valid ? { minR2Warning: minR2Value } : {}),
+        ...(maxCiHalfWidthValid ? { maximumRelativeHalfWidth: maxCiHalfWidthValue } : {}),
       },
     );
-  }, [alphaGrid, analysis, minR2Valid, minR2Value]);
+  }, [alphaGrid, analysis, maxCiHalfWidthValid, maxCiHalfWidthValue, minR2Valid, minR2Value]);
   const kissingerEa = analysis?.kissinger?.activationEnergyKJPerMol;
   const sampleContext = [...new Set(
     (ingestion?.records ?? []).map(({ sample }) => sample).filter((value): value is string => Boolean(value)),
@@ -359,6 +368,7 @@ export default function App() {
     && !mappingDirty
     && alphaGrid.status === 'valid'
     && minR2Valid
+    && maxCiHalfWidthValid
     && stageWindowInput.status !== 'invalid'
     && stageIdentityReady
     && (!requiresStageWindow || stageWindowInput.status === 'valid');
@@ -391,6 +401,7 @@ export default function App() {
     setSelectedMethods([...DEFAULT_METHODS]);
     setIncludeKissinger(true);
     setMinR2Warning(DEFAULT_MIN_R2_WARNING);
+    setMaxCiHalfWidth(DEFAULT_MAX_CI_HALF_WIDTH);
   }
 
   function beginAsyncOperation(): number {
@@ -664,16 +675,23 @@ export default function App() {
       includeKissinger && ingestion.tables.betaTp.length >= 3;
     if (
       !minR2Valid
+      || !maxCiHalfWidthValid
       || (selectedMethods.length === 0 && !hasConfiguredKissinger)
     ) {
       setAnalysis(null);
       setAnalysisStage(null);
       setSelectionIssues([{
-        code: !minR2Valid ? 'INVALID_R2_THRESHOLD' : 'NO_METHOD_SELECTED',
+        code: !minR2Valid
+          ? 'INVALID_R2_THRESHOLD'
+          : !maxCiHalfWidthValid
+            ? 'INVALID_CI_HALF_WIDTH_THRESHOLD'
+            : 'NO_METHOD_SELECTED',
         severity: 'error',
         message: !minR2Valid
           ? 'The R² warning threshold must be a finite number between 0 and 1.'
-          : 'Select at least one isoconversional method or load a Kissinger-only table.',
+          : !maxCiHalfWidthValid
+            ? 'The maximum 95% CI relative half-width must be a finite number strictly greater than 0 and at most 1.'
+            : 'Select at least one isoconversional method or load a Kissinger-only table.',
       }]);
       return;
     }
@@ -779,6 +797,7 @@ export default function App() {
       || analysisDatasetRevision.current !== dataset.revision
       || alphaGrid.status !== 'valid'
       || !minR2Valid
+      || !maxCiHalfWidthValid
     ) return;
     const operationRevision = beginAsyncOperation();
     const exportMappingRevision = mappingEditRevision.current;
@@ -794,6 +813,7 @@ export default function App() {
       selectedMethods: [...selectedMethods],
       includeKissinger,
       minR2Warning: minR2Value,
+      maximumRelativeHalfWidth: maxCiHalfWidthValue,
     } as const;
     try {
       const traces = await Promise.all(dataset.files.map(hashFile));
@@ -842,6 +862,7 @@ export default function App() {
           includeKissinger:
             exportSnapshot.includeKissinger && dataset.ingestion.tables.betaTp.length >= 3,
           minR2Warning: exportSnapshot.minR2Warning,
+          maximumRelativeHalfWidth: exportSnapshot.maximumRelativeHalfWidth,
         },
       });
       const stem = exportSnapshot.projectName.trim().toLowerCase().replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '') || 'activation-energy';
@@ -865,7 +886,7 @@ export default function App() {
           <div className="brand-copy">
             <strong>Activation Energy Studio</strong>
             <span>
-              {'v0.4.1 · offline workflow'}
+              {'v0.4.2 · offline workflow'}
             </span>
           </div>
         </div>
@@ -1467,6 +1488,23 @@ export default function App() {
                       {!minR2Valid && (
                         <small className="field-error">
                           {'Enter a finite number between 0 and 1.'}
+                        </small>
+                      )}
+                    </label>
+                    <label>
+                      {'Max 95% CI relative half-width'}
+                      <input
+                        data-testid="max-ci-half-width"
+                        inputMode="decimal"
+                        value={maxCiHalfWidth}
+                        onChange={(event) => {
+                          setMaxCiHalfWidth(event.target.value);
+                          invalidateConfiguredAnalysis();
+                        }}
+                      />
+                      {!maxCiHalfWidthValid && (
+                        <small className="field-error">
+                          {'Enter a finite number strictly greater than 0 and at most 1 (default 0.50).'}
                         </small>
                       )}
                     </label>

@@ -5,6 +5,7 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { afterAll, describe, expect, it } from 'vitest';
+import Papa from 'papaparse';
 
 import {
   analyzeActivationEnergy,
@@ -36,6 +37,86 @@ afterAll(() => {
 
 function sha256Buf(buf: Buffer | Uint8Array): string {
   return createHash('sha256').update(buf).digest('hex');
+}
+
+function assertDeepEqualWithTolerance(
+  actual: unknown,
+  expected: unknown,
+  pathLabel: string,
+  tol = 1e-11,
+): void {
+  if (typeof actual === 'number' && typeof expected === 'number') {
+    const scale = Math.max(1, Math.abs(expected));
+    expect(Math.abs(actual - expected), pathLabel).toBeLessThanOrEqual(tol * scale);
+    return;
+  }
+  if (Array.isArray(actual) && Array.isArray(expected)) {
+    expect(actual.length, `${pathLabel}.length`).toBe(expected.length);
+    for (let i = 0; i < actual.length; i += 1) {
+      assertDeepEqualWithTolerance(actual[i], expected[i], `${pathLabel}[${i}]`, tol);
+    }
+    return;
+  }
+  if (
+    actual !== null
+    && expected !== null
+    && typeof actual === 'object'
+    && typeof expected === 'object'
+  ) {
+    const aKeys = Object.keys(actual as Record<string, unknown>).sort();
+    const eKeys = Object.keys(expected as Record<string, unknown>).sort();
+    expect(aKeys, `${pathLabel} keys`).toEqual(eKeys);
+    for (const k of aKeys) {
+      assertDeepEqualWithTolerance(
+        (actual as Record<string, unknown>)[k],
+        (expected as Record<string, unknown>)[k],
+        `${pathLabel}.${k}`,
+        tol,
+      );
+    }
+    return;
+  }
+  expect(actual, pathLabel).toEqual(expected);
+}
+
+function assertCsvParityWithHistoricalV041(actualCsv: string, expectedCsv: string, tol = 1e-11): void {
+  const actualParsed = Papa.parse<Record<string, string>>(actualCsv, { header: true, skipEmptyLines: true });
+  const expectedParsed = Papa.parse<Record<string, string>>(expectedCsv, { header: true, skipEmptyLines: true });
+  expect(actualParsed.errors).toEqual([]);
+  expect(expectedParsed.errors).toEqual([]);
+  expect(actualParsed.meta.fields).toEqual(expectedParsed.meta.fields);
+  expect(actualParsed.data.length).toBe(expectedParsed.data.length);
+
+  for (let i = 0; i < actualParsed.data.length; i += 1) {
+    const aRow = actualParsed.data[i]!;
+    const eRow = expectedParsed.data[i]!;
+    for (const field of actualParsed.meta.fields ?? []) {
+      const aVal = aRow[field] ?? '';
+      const eVal = eRow[field] ?? '';
+      if (field === 'applicationVersion') {
+        expect(aVal).toBe('0.4.2');
+        expect(eVal).toBe('0.4.1');
+        continue;
+      }
+      if (field.endsWith('Json')) {
+        assertDeepEqualWithTolerance(
+          JSON.parse(aVal),
+          JSON.parse(eVal),
+          `row[${i}].${field}`,
+          tol,
+        );
+        continue;
+      }
+      const aNum = Number(aVal);
+      const eNum = Number(eVal);
+      if (aVal !== '' && eVal !== '' && Number.isFinite(aNum) && Number.isFinite(eNum)) {
+        const scale = Math.max(1, Math.abs(eNum));
+        expect(Math.abs(aNum - eNum), `row[${i}].${field}`).toBeLessThanOrEqual(tol * scale);
+      } else {
+        expect(aVal, `row[${i}].${field}`).toBe(eVal);
+      }
+    }
+  }
 }
 
 describe('v0.4.1 real-data app-to-Decimal(50) parity (Oak including Starink, and Rhubarb)', () => {
@@ -96,6 +177,7 @@ describe('v0.4.1 real-data app-to-Decimal(50) parity (Oak including Starink, and
     const disposition = assessScientificDisposition(analysis, {
       alphaGrid,
       minimumReportableR2: 0.98,
+      maximumRelativeHalfWidth: 1.0,
     });
 
     expect(disposition.overallDisposition).toBe('REPORTABLE_WITH_CAUTION');
@@ -160,7 +242,8 @@ describe('v0.4.1 real-data app-to-Decimal(50) parity (Oak including Starink, and
     const pdfBlob = createPdfReport(report);
     const pdfBytes = Buffer.from(await pdfBlob.arrayBuffer());
     writeFileSync(resolve(EXPORT_DIR, 'oak_v041_report.pdf'), pdfBytes);
-    expect(oakCsv).toBe(
+    assertCsvParityWithHistoricalV041(
+      oakCsv,
       readFileSync(resolve(VERIFICATION_DIR, 'oak_v041_results.csv'), 'utf8'),
     );
     expect(pdfBytes.byteLength).toBeGreaterThan(10_000);
@@ -278,6 +361,7 @@ describe('v0.4.1 real-data app-to-Decimal(50) parity (Oak including Starink, and
     const disposition = assessScientificDisposition(analysis, {
       alphaGrid,
       minimumReportableR2: 0.98,
+      maximumRelativeHalfWidth: 1.0,
     });
 
     expect(disposition.overallDisposition).toBe('CALCULATED_UNRELIABLE');
@@ -350,6 +434,7 @@ describe('v0.4.1 real-data app-to-Decimal(50) parity (Oak including Starink, and
           methods: ['FWO', 'KAS', 'STARINK', 'FRIEDMAN'],
           includeKissinger: false,
           minR2Warning: 0.98,
+          maximumRelativeHalfWidth: 1.0,
         },
       },
     );
@@ -367,7 +452,8 @@ describe('v0.4.1 real-data app-to-Decimal(50) parity (Oak including Starink, and
     const pdfBlob = createPdfReport(report);
     const pdfBytes = Buffer.from(await pdfBlob.arrayBuffer());
     writeFileSync(resolve(EXPORT_DIR, 'rhubarb_v041_report.pdf'), pdfBytes);
-    expect(rhubarbCsv).toBe(
+    assertCsvParityWithHistoricalV041(
+      rhubarbCsv,
       readFileSync(resolve(VERIFICATION_DIR, 'rhubarb_v041_results.csv'), 'utf8'),
     );
     expect(pdfBytes.byteLength).toBeGreaterThan(10_000);

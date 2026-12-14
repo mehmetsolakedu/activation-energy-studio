@@ -30,6 +30,11 @@ const VERIFIER = path.resolve(
   'scripts/verify-release-package.mjs',
 );
 const CURRENT_RELEASE = Object.freeze({
+  manifestPath: 'release/v0.4.2/MANIFEST.v0.4.2.json',
+  checksumPath: 'release/v0.4.2/SHA256SUMS.v0.4.2.txt',
+  expectedVersion: '0.4.2',
+});
+const HISTORICAL_V041_RELEASE = Object.freeze({
   manifestPath: 'release/v0.4.1/MANIFEST.v0.4.1.json',
   checksumPath: 'release/v0.4.1/SHA256SUMS.v0.4.1.txt',
   expectedVersion: '0.4.1',
@@ -56,13 +61,19 @@ const HISTORICAL_V030_RELEASE = Object.freeze({
 });
 const CURRENT_LOCKS = Object.freeze({
   manifest:
-    'b8d45331068232c3e44c49005ff90d6bb59f01d596a718ee0d7816800730c6b3',
+    '9de0e5bff7741b012127b2d54734d664c0bfa13b49c0c24b96cd7e2a8d7b7e85',
   checksum:
-    '3c8dc06db46da749cc87ffa352ec48bfd611dcc00bb9377464145633c9fe9493',
+    '52506011e8945811aa5a7ab43be90dbe0a82fce5dbecfe40bbb2ec4185647430',
   artifact:
-    '1993e1cff6c015603e4267a25bf060823eba444c54560cd65bbb42208d0c9a2d',
+    '788fedd516d0d351dea5a99008bd8e571e88eeeedea43cc67260707f17c3be1f',
 });
 const HISTORICAL_LOCKS = Object.freeze({
+  v041Manifest:
+    'b8d45331068232c3e44c49005ff90d6bb59f01d596a718ee0d7816800730c6b3',
+  v041Checksum:
+    '3c8dc06db46da749cc87ffa352ec48bfd611dcc00bb9377464145633c9fe9493',
+  v041Artifact:
+    '1993e1cff6c015603e4267a25bf060823eba444c54560cd65bbb42208d0c9a2d',
   v040Manifest:
     'dbde6893fa2b58b0e7c6678a4d22499014eb89b7f559868bb63b3e2e534d08c2',
   v040Checksum:
@@ -122,17 +133,17 @@ test.after(() => {
   }
 });
 
-test('checked-in v0.4.1 Research Preview manifest and checksum bind the complete package', () => {
+test('checked-in v0.4.2 Research Preview manifest and checksum bind the complete package', () => {
   const result = verifyReleasePackage({
     projectRoot: PROJECT_ROOT,
     ...CURRENT_RELEASE,
   });
-  assert.equal(result.version, '0.4.1');
+  assert.equal(result.version, '0.4.2');
   assert.equal(result.manifestFileCount, 52);
   assert.equal(result.checksumEntryCount, 53);
   assert.equal(
     result.artifactPath,
-    'release/v0.4.1/Activation-Energy-Studio-v0.4.1.html',
+    'release/v0.4.2/Activation-Energy-Studio-v0.4.2.html',
   );
   assert.equal(result.artifactSha256, CURRENT_LOCKS.artifact);
   assert.equal(
@@ -150,30 +161,30 @@ test('checked-in v0.4.1 Research Preview manifest and checksum bind the complete
   assert.equal(manifest.schema, RELEASE_PACKAGE_SCHEMA);
   assert.equal(manifest.release.status, 'RELEASED');
   assert.equal(manifest.release.classification, 'OPEN_SOURCE_RELEASE');
-  assert.equal(manifest.release.releaseDate, '2026-11-23');
+  assert.equal(manifest.release.releaseDate, '2026-12-14');
   assert.equal(manifest.release.externalPublicationApproved, true);
   assert.equal(manifest.release.releaseAuthority, 'Mehmet Solak');
   assert.equal(manifest.release.bytes, result.artifactBytes);
   assert.equal(manifest.release.sha256, result.artifactSha256);
-  assert.match(manifest.releaseSummary.scope, /ACTIVATION_ENERGY_CI_INCLUDES_NONPOSITIVE/u);
+  assert.match(manifest.releaseSummary.scope, /ACTIVATION_ENERGY_CI_HALF_WIDTH_EXCEEDED/u);
 
   const cli = runVerifier(PROJECT_ROOT, CURRENT_RELEASE);
   assert.equal(cli.status, 0, cli.stdout + cli.stderr);
-  assert.match(cli.stdout, /PASS RELEASE_PACKAGE_CURRENT v0\.4\.1/u);
+  assert.match(cli.stdout, /PASS RELEASE_PACKAGE_CURRENT v0\.4\.2/u);
   assert.match(cli.stdout, /MANIFEST_FILES 52/u);
   assert.match(cli.stdout, /CHECKSUM_ENTRIES 53/u);
 });
 
-test('read-only verifier rejects a tampered v0.4.1 artifact without rewriting locks', () => {
+test('read-only verifier rejects a tampered v0.4.2 artifact without rewriting locks', () => {
   const temporaryRoot = mkdtempSync(path.join(tmpdir(), 'ae-release-check-'));
   temporaryDirectories.push(temporaryRoot);
   const sourceReleaseDirectory = path.resolve(
     PROJECT_ROOT,
-    'release/v0.4.1',
+    'release/v0.4.2',
   );
   const temporaryReleaseDirectory = path.resolve(
     temporaryRoot,
-    'release/v0.4.1',
+    'release/v0.4.2',
   );
   mkdirSync(path.dirname(temporaryReleaseDirectory), { recursive: true });
   cpSync(sourceReleaseDirectory, temporaryReleaseDirectory, { recursive: true });
@@ -191,7 +202,7 @@ test('read-only verifier rejects a tampered v0.4.1 artifact without rewriting lo
   appendFileSync(
     path.resolve(
       temporaryReleaseDirectory,
-      'Activation-Energy-Studio-v0.4.1.html',
+      'Activation-Energy-Studio-v0.4.2.html',
     ),
     '\n<!-- integrity-test tamper -->\n',
   );
@@ -215,11 +226,11 @@ test('read-only verifier rejects a package file omitted from manifest and checks
   temporaryDirectories.push(temporaryRoot);
   const temporaryReleaseDirectory = path.resolve(
     temporaryRoot,
-    'release/v0.4.1',
+    'release/v0.4.2',
   );
   mkdirSync(path.dirname(temporaryReleaseDirectory), { recursive: true });
   cpSync(
-    path.resolve(PROJECT_ROOT, 'release/v0.4.1'),
+    path.resolve(PROJECT_ROOT, 'release/v0.4.2'),
     temporaryReleaseDirectory,
     { recursive: true },
   );
@@ -247,11 +258,11 @@ test('read-only verifier rejects symbolic links anywhere in the package tree', (
   temporaryDirectories.push(temporaryRoot);
   const temporaryReleaseDirectory = path.resolve(
     temporaryRoot,
-    'release/v0.4.1',
+    'release/v0.4.2',
   );
   mkdirSync(path.dirname(temporaryReleaseDirectory), { recursive: true });
   cpSync(
-    path.resolve(PROJECT_ROOT, 'release/v0.4.1'),
+    path.resolve(PROJECT_ROOT, 'release/v0.4.2'),
     temporaryReleaseDirectory,
     { recursive: true },
   );
@@ -271,12 +282,12 @@ test('read-only verifier rejects symbolic links anywhere in the package tree', (
 
 test('packager SBOM gate rejects stale lockfile provenance', () => {
   const current = verifyProductionSbom({ projectRoot: PROJECT_ROOT });
-  assert.equal(current.version, '0.4.1');
+  assert.equal(current.version, '0.4.2');
   assert.ok(current.componentCount > 0);
 
   const temporaryRoot = mkdtempSync(path.join(tmpdir(), 'ae-sbom-stale-'));
   temporaryDirectories.push(temporaryRoot);
-  mkdirSync(path.resolve(temporaryRoot, 'release/v0.4.1'), { recursive: true });
+  mkdirSync(path.resolve(temporaryRoot, 'release/v0.4.2'), { recursive: true });
   cpSync(
     path.resolve(PROJECT_ROOT, 'package.json'),
     path.resolve(temporaryRoot, 'package.json'),
@@ -286,7 +297,7 @@ test('packager SBOM gate rejects stale lockfile provenance', () => {
     path.resolve(temporaryRoot, 'package-lock.json'),
   );
   const sbom = JSON.parse(readFileSync(
-    path.resolve(PROJECT_ROOT, 'release/v0.4.1/SBOM.production.cdx.json'),
+    path.resolve(PROJECT_ROOT, 'release/v0.4.2/SBOM.production.cdx.json'),
     'utf8',
   ));
   const lockHash = sbom.metadata.component.properties.find(
@@ -295,7 +306,7 @@ test('packager SBOM gate rejects stale lockfile provenance', () => {
   );
   lockHash.value = '0'.repeat(64);
   writeFileSync(
-    path.resolve(temporaryRoot, 'release/v0.4.1/SBOM.production.cdx.json'),
+    path.resolve(temporaryRoot, 'release/v0.4.2/SBOM.production.cdx.json'),
     `${JSON.stringify(sbom, null, 2)}\n`,
     'utf8',
   );
@@ -338,7 +349,7 @@ test('current-release manifest, schema, runtime, and normative equations share c
   const packagedSpec = readFileSync(
     path.resolve(
       PROJECT_ROOT,
-      'release/v0.4.1/SCIENTIFIC_SPECIFICATION.md',
+      'release/v0.4.2/SCIENTIFIC_SPECIFICATION.md',
     ),
     'utf8',
   );
@@ -354,6 +365,29 @@ test('current-release manifest, schema, runtime, and normative equations share c
   );
   assert.match(rootSpec, /R = 8\.31446261815324 J mol\^-1 K\^-1/u);
   assert.doesNotMatch(rootSpec, /1\.0518/u);
+});
+
+test('immutable v0.4.1 package still passes and remains hash-locked', () => {
+  const result = verifyReleasePackage({
+    projectRoot: PROJECT_ROOT,
+    ...HISTORICAL_V041_RELEASE,
+  });
+  assert.equal(result.version, '0.4.1');
+  assert.equal(result.manifestFileCount, 52);
+  assert.equal(result.checksumEntryCount, 53);
+  assert.equal(result.artifactSha256, HISTORICAL_LOCKS.v041Artifact);
+  assert.equal(
+    sha256(path.resolve(PROJECT_ROOT, HISTORICAL_V041_RELEASE.manifestPath)),
+    HISTORICAL_LOCKS.v041Manifest,
+  );
+  assert.equal(
+    sha256(path.resolve(PROJECT_ROOT, HISTORICAL_V041_RELEASE.checksumPath)),
+    HISTORICAL_LOCKS.v041Checksum,
+  );
+
+  const cli = runVerifier(PROJECT_ROOT, HISTORICAL_V041_RELEASE);
+  assert.equal(cli.status, 0, cli.stdout + cli.stderr);
+  assert.match(cli.stdout, /PASS RELEASE_PACKAGE_CURRENT v0\.4\.1/u);
 });
 
 test('immutable v0.4.0 package still passes and remains hash-locked', () => {

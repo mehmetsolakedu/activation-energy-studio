@@ -284,6 +284,11 @@
             },
             "includeKissinger": { "type": "boolean" },
             "minR2Warning": { "type": "number", "minimum": 0, "maximum": 1 },
+            "maximumRelativeHalfWidth": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 1
+            },
             "stageWindowCelsius": {
               "oneOf": [
                 { "type": "null" },

@@ -1,0 +1,135 @@
+{
+  "htmlSha256": "788fedd516d0d351dea5a99008bd8e571e88eeeedea43cc67260707f17c3be1f",
+  "htmlBytes": 2565720,
+  "executedAt": "2026-12-14T14:37:07.016Z",
+  "platform": "darwin",
+  "osType": "Darwin",
+  "osRelease": "25.6.0",
+  "arch": "arm64",
+  "nodeVersion": "v24.14.0",
+  "allExternalRequestsZero": true,
+  "allConsoleErrorsZero": true,
+  "oakCanonicalJsonIdenticalAcrossEngines": false,
+  "oakCsvIdenticalAcrossEngines": false,
+  "rhubarbCanonicalJsonIdenticalAcrossEngines": false,
+  "rhubarbCsvIdenticalAcrossEngines": false,
+  "runs": [
+    {
+      "label": "macos_chrome",
+      "releaseChannel": "Google Chrome Stable (macOS arm64 system channel)",
+      "browserVersion": "158.0.8127.108",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "externalRequestCount": 0,
+      "externalRequests": [],
+      "consoleErrorCount": 0,
+      "consoleErrors": [],
+      "selfTestStatus": "PASS",
+      "directXlsxUpload": {
+        "hasFilename": true,
+        "hasSheetName": true,
+        "resultCount": 64
+      },
+      "oak": {
+        "appVersion": "0.4.2",
+        "maximumRelativeHalfWidth": 0.5,
+        "resultCount": 51,
+        "dispositions": {
+          "REPORTABLE_WITH_CAUTION": 51
+        },
+        "canonicalJsonSha256": "98114d96da64a325af00b8bd635fdae709b44548a31176b09df28548bb5acd96",
+        "csvSha256": "c628fce7c6431057b1d66fab29d79a0ca09073d48c05d380260e5b3819300e69",
+        "pdfBytes": 372770
+      },
+      "rhubarb": {
+        "appVersion": "0.4.2",
+        "maximumRelativeHalfWidth": 0.5,
+        "resultCount": 64,
+        "dispositions": {
+          "CALCULATED_UNRELIABLE": 62,
+          "REPORTABLE_WITH_CAUTION": 2
+        },
+        "canonicalJsonSha256": "00462dd02f714c3515afe36db3c48f4953349baf2b19e3b79c03a86cfb04ff12",
+        "csvSha256": "198dccd711e9ca06a8da8975df28e42c863c0abe4b61cdbc835acfc085b2f9e5",
+        "pdfBytes": 415216
+      }
+    },
+    {
+      "label": "macos_firefox",
+      "releaseChannel": "Mozilla Firefox (Playwright bundled build)",
+      "browserVersion": "159.0",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:159.0) Gecko/20100101 Firefox/159.0",
+      "externalRequestCount": 0,
+      "externalRequests": [],
+      "consoleErrorCount": 0,
+      "consoleErrors": [],
+      "selfTestStatus": "PASS",
+      "directXlsxUpload": {
+        "hasFilename": true,
+        "hasSheetName": true,
+        "resultCount": 64
+      },
+      "oak": {
+        "appVersion": "0.4.2",
+        "maximumRelativeHalfWidth": 0.5,
+        "resultCount": 51,
+        "dispositions": {
+          "REPORTABLE_WITH_CAUTION": 51
+        },
+        "canonicalJsonSha256": "dcdc887ab7a372c16038c62ff980fe449f7d7a75ffbb7c0886e88e3bd1ca7a2a",
+        "csvSha256": "c0a4ead19ccdf571150f2452f55992b312666dd6330128f6413130dcf2cc1f08",
+        "pdfBytes": 372775
+      },
+      "rhubarb": {
+        "appVersion": "0.4.2",
+        "maximumRelativeHalfWidth": 0.5,
+        "resultCount": 64,
+        "dispositions": {
+          "CALCULATED_UNRELIABLE": 62,
+          "REPORTABLE_WITH_CAUTION": 2
+        },
+        "canonicalJsonSha256": "779874aef76403b95043940d10b23778d630904eca28355cd4aed95fe2925cb6",
+        "csvSha256": "d6ced2c5980cf35757a035779f557ccf7ec76a882e6b15836a1c17c949190033",
+        "pdfBytes": 415219
+      }
+    },
+    {
+      "label": "macos_webkit",
+      "releaseChannel": "WebKit / Safari engine (Playwright bundled build)",
+      "browserVersion": "27.2",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "externalRequestCount": 0,
+      "externalRequests": [],
+      "consoleErrorCount": 0,
+      "consoleErrors": [],
+      "selfTestStatus": "PASS",
+      "directXlsxUpload": {
+        "hasFilename": true,
+        "hasSheetName": true,
+        "resultCount": 64
+      },
+      "oak": {
+        "appVersion": "0.4.2",
+        "maximumRelativeHalfWidth": 0.5,
+        "resultCount": 51,
+        "dispositions": {
+          "REPORTABLE_WITH_CAUTION": 51
+        },
+        "canonicalJsonSha256": "98114d96da64a325af00b8bd635fdae709b44548a31176b09df28548bb5acd96",
+        "csvSha256": "c628fce7c6431057b1d66fab29d79a0ca09073d48c05d380260e5b3819300e69",
+        "pdfBytes": 372770
+      },
+      "rhubarb": {
+        "appVersion": "0.4.2",
+        "maximumRelativeHalfWidth": 0.5,
+        "resultCount": 64,
+        "dispositions": {
+          "CALCULATED_UNRELIABLE": 62,
+          "REPORTABLE_WITH_CAUTION": 2
+        },
+        "canonicalJsonSha256": "00462dd02f714c3515afe36db3c48f4953349baf2b19e3b79c03a86cfb04ff12",
+        "csvSha256": "198dccd711e9ca06a8da8975df28e42c863c0abe4b61cdbc835acfc085b2f9e5",
+        "pdfBytes": 415216
+      }
+    }
+  ]
+}

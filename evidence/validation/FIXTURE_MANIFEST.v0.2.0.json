@@ -12,9 +12,9 @@
     "scopeBoundary": "Only regular files recursively contained by tests/fixtures are locked; node_modules, output, and release are outside this root."
   },
   "summary": {
-    "fixtureCount": 82,
-    "totalBytes": 10859496,
-    "fixtureSetSha256": "01c86c80637bab25018369b2e3f2b6111647804b216e39b804cb482c3b8bedfa"
+    "fixtureCount": 83,
+    "totalBytes": 10968931,
+    "fixtureSetSha256": "74604d75fb9c5a934a7cc7732212c8ed319120f3a22f10a6cd43c6ffe68f2eca"
   },
   "fixtures": [
     {
@@ -31,6 +31,11 @@
       "path": "tests/fixtures/audit-v041/variable-kinetics-and-kissinger-fixtures.json",
       "bytes": 51585,
       "sha256": "6fabed7ecc0c70cf091b9e96c897494f6638e654f31ac9c5a447c24416c63a29"
+    },
+    {
+      "path": "tests/fixtures/audit-v042/r2-extended-validation-fixtures.json",
+      "bytes": 109435,
+      "sha256": "908cb94b42c0b694f60b2ba2b54ac76c4f207a25625df2d56609893595ddffbb"
     },
     {
       "path": "tests/fixtures/bare_ambiguous.csv",

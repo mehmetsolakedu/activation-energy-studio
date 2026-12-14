@@ -51,6 +51,7 @@ export interface ScientificResultDisposition {
   readonly disposition: ScientificDisposition;
   readonly activationEnergyKJPerMol: number | null;
   readonly r2: number | null;
+  readonly relativeHalfWidth95?: number | null;
   readonly reasons: readonly ScientificDispositionReason[];
   readonly nextExperimentHints: readonly string[];
 }
@@ -79,6 +80,7 @@ export interface ScientificMethodDisposition {
 
 export interface ScientificDispositionAssessment {
   readonly minimumReportableR2: number;
+  readonly maximumRelativeHalfWidth?: number;
   readonly overallDisposition: ScientificDisposition;
   readonly methods: readonly ScientificMethodDisposition[];
   readonly kissinger?: ScientificMethodDisposition;
@@ -117,9 +119,15 @@ export interface ScientificDispositionOptions {
    */
   readonly alphaGrid?: readonly number[];
   readonly minimumReportableR2?: number;
+  /**
+   * Maximum acceptable relative 95% CI half-width h_rel = halfWidth95 / |Ea|
+   * in (0, 1]. Default 0.50 (50% of apparent Ea).
+   */
+  readonly maximumRelativeHalfWidth?: number;
 }
 
 const DEFAULT_MINIMUM_REPORTABLE_R2 = 0.98;
+export const DEFAULT_MAXIMUM_RELATIVE_HALF_WIDTH = 0.5;
 const ALPHA_MATCH_TOLERANCE = ALPHA_EQUIVALENCE_TOLERANCE;
 
 const UNRELIABLE_WARNING_CODES = new Set<DiagnosticCode>([
@@ -154,6 +162,7 @@ const REASON_MESSAGES: Partial<Record<DiagnosticCode, string>> = {
 
 const NEXT_EXPERIMENT_HINTS: Partial<Record<string, string>> = {
   ACTIVATION_ENERGY_CI_INCLUDES_NONPOSITIVE: 'Add independent heating rates over a wider span so the 95% slope confidence interval excludes zero before reporting.',
+  ACTIVATION_ENERGY_CI_HALF_WIDTH_EXCEEDED: 'Add independent heating rates over a wider span so the 95% confidence-interval relative half-width falls within the configured precision bound before reporting.',
   LOW_R2: 'Inspect raw curves, stage bounds and influential runs; add independent heating rates before reporting.',
   NONPOSITIVE_APPARENT_EA: 'Repeat the experiment and verify stage identity, temperature mapping and heating-rate metadata.',
   LIMITED_HEATING_RATES: 'Add at least one independent heating rate to improve uncertainty estimation.',
@@ -180,6 +189,7 @@ const NEXT_EXPERIMENT_HINTS: Partial<Record<string, string>> = {
 function validateOptions(options: ScientificDispositionOptions): {
   alphaGrid: number[] | undefined;
   minimumReportableR2: number;
+  maximumRelativeHalfWidth: number;
 } {
   const minimumReportableR2 =
     options.minimumReportableR2 ?? DEFAULT_MINIMUM_REPORTABLE_R2;
@@ -190,9 +200,20 @@ function validateOptions(options: ScientificDispositionOptions): {
   ) {
     throw new RangeError('minimumReportableR2 must be a finite number from 0 to 1.');
   }
+  const maximumRelativeHalfWidth =
+    options.maximumRelativeHalfWidth ?? DEFAULT_MAXIMUM_RELATIVE_HALF_WIDTH;
+  if (
+    !Number.isFinite(maximumRelativeHalfWidth)
+    || !(maximumRelativeHalfWidth > 0)
+    || maximumRelativeHalfWidth > 1
+  ) {
+    throw new RangeError(
+      'maximumRelativeHalfWidth must be a finite number strictly greater than 0 and at most 1.',
+    );
+  }
 
   if (options.alphaGrid === undefined) {
-    return { alphaGrid: undefined, minimumReportableR2 };
+    return { alphaGrid: undefined, minimumReportableR2, maximumRelativeHalfWidth };
   }
   const alphaGrid = [...options.alphaGrid];
   const sortedAlphaGrid = [...alphaGrid].sort((left, right) => left - right);
@@ -210,7 +231,7 @@ function validateOptions(options: ScientificDispositionOptions): {
   ) {
     throw new RangeError('alphaGrid must contain unique finite values strictly between 0 and 1.');
   }
-  return { alphaGrid: sortedAlphaGrid, minimumReportableR2 };
+  return { alphaGrid: sortedAlphaGrid, minimumReportableR2, maximumRelativeHalfWidth };
 }
 
 function sameAlpha(left: number, right: number): boolean {
@@ -303,9 +324,29 @@ interface NumericResultInput {
   readonly computationStatus: CalculationStatus;
   readonly activationEnergyKJPerMol: number | undefined;
   readonly r2: number | undefined;
+  readonly slope: number | undefined;
   readonly slopeConfidence95: readonly [number, number] | undefined;
   readonly diagnostics: readonly Diagnostic[];
   readonly minimumReportableR2: number;
+  readonly maximumRelativeHalfWidth: number;
+}
+
+function computeRelativeHalfWidth95(
+  slope: number | undefined,
+  slopeConfidence95: readonly [number, number] | undefined,
+): number | null {
+  if (slopeConfidence95 === undefined || !slopeConfidence95.every(Number.isFinite)) {
+    return null;
+  }
+  const [lower, upper] = slopeConfidence95;
+  const halfWidth = Math.abs(upper - lower) / 2;
+  const center =
+    slope !== undefined && Number.isFinite(slope) && slope !== 0
+      ? slope
+      : (lower + upper) / 2;
+  if (!Number.isFinite(center) || center === 0) return null;
+  const ratio = halfWidth / Math.abs(center);
+  return Number.isFinite(ratio) ? ratio : null;
 }
 
 function classifyNumericResult(input: NumericResultInput): ScientificResultDisposition {
@@ -316,6 +357,10 @@ function classifyNumericResult(input: NumericResultInput): ScientificResultDispo
   );
   const reasons = scopedDiagnostics.map((diagnostic) =>
     reasonFromDiagnostic(diagnostic, hasNumericResult));
+  const relativeHalfWidth95 = computeRelativeHalfWidth95(
+    input.slope,
+    input.slopeConfidence95,
+  );
 
   let disposition: ScientificDisposition;
   if (!hasNumericResult) {
@@ -360,6 +405,22 @@ function classifyNumericResult(input: NumericResultInput): ScientificResultDispo
       message: 'The 95% confidence interval includes a nonnegative slope and therefore a nonpositive apparent activation energy.',
       severity: 'unreliable',
     });
+  } else if (
+    relativeHalfWidth95 === null
+    || relativeHalfWidth95 > input.maximumRelativeHalfWidth
+  ) {
+    disposition = 'CALCULATED_UNRELIABLE';
+    const observedText =
+      relativeHalfWidth95 === null
+        ? 'unavailable'
+        : `${(relativeHalfWidth95 * 100).toFixed(1)}%`;
+    reasons.unshift({
+      code: 'ACTIVATION_ENERGY_CI_HALF_WIDTH_EXCEEDED',
+      message:
+        `The 95% confidence-interval relative half-width (${observedText}) `
+        + `exceeds the configured ${(input.maximumRelativeHalfWidth * 100).toFixed(0)}% limit.`,
+      severity: 'unreliable',
+    });
   } else if (!Number.isFinite(input.r2)) {
     disposition = 'CALCULATED_UNRELIABLE';
     reasons.unshift({
@@ -389,7 +450,7 @@ function classifyNumericResult(input: NumericResultInput): ScientificResultDispo
     disposition = 'REPORTABLE';
     reasons.push({
       code: 'FINITE_POSITIVE_RESULT_WITH_ACCEPTABLE_R2',
-      message: 'The result is finite, positive and meets the configured R² threshold.',
+      message: 'The result is finite, positive, meets the configured R² threshold, and satisfies the 95% CI precision bound.',
       severity: 'info',
     });
   }
@@ -405,6 +466,7 @@ function classifyNumericResult(input: NumericResultInput): ScientificResultDispo
     activationEnergyKJPerMol:
       input.activationEnergyKJPerMol === undefined ? null : input.activationEnergyKJPerMol,
     r2: input.r2 === undefined ? null : input.r2,
+    relativeHalfWidth95,
     reasons: unique,
     nextExperimentHints: hintsForReasons(unique),
   };
@@ -553,6 +615,7 @@ function summarizeAlphaMethod(
   method: AlphaMethodResult,
   configuredAlphaGrid: readonly number[] | undefined,
   minimumReportableR2: number,
+  maximumRelativeHalfWidth: number,
 ): ScientificMethodDisposition {
   const diagnostics = diagnosticsForMethod(analysis, method);
   const alphaGrid = configuredAlphaGrid ?? inferredAlphaGrid(method, diagnostics);
@@ -565,9 +628,11 @@ function summarizeAlphaMethod(
       computationStatus: method.status,
       activationEnergyKJPerMol: estimate?.activationEnergyKJPerMol,
       r2: estimate?.regression.r2,
+      slope: estimate?.regression.slope,
       slopeConfidence95: estimate?.regression.slopeConfidence95,
       diagnostics,
       minimumReportableR2,
+      maximumRelativeHalfWidth,
     });
   });
   const mean = meanDecision(method.method, results, diagnostics);
@@ -589,6 +654,7 @@ function summarizeKissinger(
   analysis: ActivationEnergyAnalysis,
   kissinger: KissingerResult,
   minimumReportableR2: number,
+  maximumRelativeHalfWidth: number,
 ): ScientificMethodDisposition {
   const diagnostics = diagnosticsForMethod(analysis, kissinger);
   const result = classifyNumericResult({
@@ -598,9 +664,11 @@ function summarizeKissinger(
     computationStatus: kissinger.status,
     activationEnergyKJPerMol: kissinger.activationEnergyKJPerMol,
     r2: kissinger.regression?.r2,
+    slope: kissinger.regression?.slope,
     slopeConfidence95: kissinger.regression?.slopeConfidence95,
     diagnostics,
     minimumReportableR2,
+    maximumRelativeHalfWidth,
   });
   return {
     method: 'KISSINGER',
@@ -643,17 +711,29 @@ export function assessScientificDisposition(
   analysis: ActivationEnergyAnalysis,
   options: ScientificDispositionOptions = {},
 ): ScientificDispositionAssessment {
-  const { alphaGrid, minimumReportableR2 } = validateOptions(options);
+  const { alphaGrid, minimumReportableR2, maximumRelativeHalfWidth } = validateOptions(options);
   const methods = analysis.methods.map((method) =>
-    summarizeAlphaMethod(analysis, method, alphaGrid, minimumReportableR2));
+    summarizeAlphaMethod(
+      analysis,
+      method,
+      alphaGrid,
+      minimumReportableR2,
+      maximumRelativeHalfWidth,
+    ));
   const kissinger =
     analysis.kissinger === undefined
       ? undefined
-      : summarizeKissinger(analysis, analysis.kissinger, minimumReportableR2);
+      : summarizeKissinger(
+          analysis,
+          analysis.kissinger,
+          minimumReportableR2,
+          maximumRelativeHalfWidth,
+        );
   const summaries = [...methods, ...(kissinger === undefined ? [] : [kissinger])];
   const reasons = uniqueReasons(summaries.flatMap((summary) => summary.reasons));
   return {
     minimumReportableR2,
+    maximumRelativeHalfWidth,
     overallDisposition: overallDisposition(summaries),
     methods,
     ...(kissinger === undefined ? {} : { kissinger }),

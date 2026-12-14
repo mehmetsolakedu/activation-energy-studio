@@ -1,0 +1,3771 @@
+{
+  "singleStepModels": {
+    "F1": {
+      "name": "single-step-f1",
+      "model": "F1",
+      "trueEa": 120.0,
+      "alphaGrid": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85
+      ],
+      "runs": [
+        {
+          "id": "F1-beta-5",
+          "heatingRateKPerMinute": 5.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 529.0029709257,
+              "dAlphaDtPerMinute": 0.0134571727383813
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 542.3536778134,
+              "dAlphaDtPerMinute": 0.0249542694985405
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 550.7109213487,
+              "dAlphaDtPerMinute": 0.0352942975389703
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 556.9832702542,
+              "dAlphaDtPerMinute": 0.0446219314985978
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 562.1100475984,
+              "dAlphaDtPerMinute": 0.0529856933956122
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 566.5200563648,
+              "dAlphaDtPerMinute": 0.0603946250242602
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 570.4482791392,
+              "dAlphaDtPerMinute": 0.0668348911526793
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 574.0399878525,
+              "dAlphaDtPerMinute": 0.0722755414189098
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 577.3938561163,
+              "dAlphaDtPerMinute": 0.0766704780673415
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 580.5827145997,
+              "dAlphaDtPerMinute": 0.0799577852475283
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 583.6651043132,
+              "dAlphaDtPerMinute": 0.0820575456079339
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 586.6926830725,
+              "dAlphaDtPerMinute": 0.0828674931490091
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 589.716162644,
+              "dAlphaDtPerMinute": 0.082255992499792
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 592.7915868162,
+              "dAlphaDtPerMinute": 0.0800504683412131
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 595.9893033558,
+              "dAlphaDtPerMinute": 0.0760177462512784
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 599.4103916033,
+              "dAlphaDtPerMinute": 0.0698280766491716
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 603.2240300874,
+              "dAlphaDtPerMinute": 0.0609819728765215
+            }
+          ]
+        },
+        {
+          "id": "F1-beta-10",
+          "heatingRateKPerMinute": 10.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 541.8472117175,
+              "dAlphaDtPerMinute": 0.0256935140291275
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 555.8397682307,
+              "dAlphaDtPerMinute": 0.0475937062440163
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 564.6064207148,
+              "dAlphaDtPerMinute": 0.0672696743883526
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 571.1898795806,
+              "dAlphaDtPerMinute": 0.085005289892632
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 576.5733838705,
+              "dAlphaDtPerMinute": 0.100897145165013
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 581.2059967748,
+              "dAlphaDtPerMinute": 0.114965221676883
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 585.3338537072,
+              "dAlphaDtPerMinute": 0.127184982934362
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 589.1092359424,
+              "dAlphaDtPerMinute": 0.137499267307682
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 592.6355776578,
+              "dAlphaDtPerMinute": 0.145821583088358
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 595.9892969649,
+              "dAlphaDtPerMinute": 0.15203545302286
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 599.2318435088,
+              "dAlphaDtPerMinute": 0.155990019862674
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 602.4175009307,
+              "dAlphaDtPerMinute": 0.157492059429706
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 605.5996034813,
+              "dAlphaDtPerMinute": 0.156292590780812
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 608.8371578761,
+              "dAlphaDtPerMinute": 0.152065075824768
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 612.2042782852,
+              "dAlphaDtPerMinute": 0.144368082778147
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 615.8075462421,
+              "dAlphaDtPerMinute": 0.13257737523277
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 619.8254108412,
+              "dAlphaDtPerMinute": 0.115747248557902
+            }
+          ]
+        },
+        {
+          "id": "F1-beta-20",
+          "heatingRateKPerMinute": 20.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 555.3086796366,
+              "dAlphaDtPerMinute": 0.049005606405244
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 569.9894112991,
+              "dAlphaDtPerMinute": 0.0906748032751494
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 579.1955671603,
+              "dAlphaDtPerMinute": 0.128071789970759
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 586.113293465,
+              "dAlphaDtPerMinute": 0.161753274171225
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 591.7728279136,
+              "dAlphaDtPerMinute": 0.191911398283299
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 596.6449002549,
+              "dAlphaDtPerMinute": 0.218589446039074
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 600.9876304583,
+              "dAlphaDtPerMinute": 0.241744672432593
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 604.9607754614,
+              "dAlphaDtPerMinute": 0.261271500871929
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 608.6729045646,
+              "dAlphaDtPerMinute": 0.277008271642786
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 612.2042754606,
+              "dAlphaDtPerMinute": 0.288736134150782
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 615.6194682209,
+              "dAlphaDtPerMinute": 0.296170828841083
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 618.9755919148,
+              "dAlphaDtPerMinute": 0.298947826289752
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 622.3288106322,
+              "dAlphaDtPerMinute": 0.296596930203045
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 625.7413185912,
+              "dAlphaDtPerMinute": 0.288501065776309
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 629.2913178637,
+              "dAlphaDtPerMinute": 0.273825937136422
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 633.0913239666,
+              "dAlphaDtPerMinute": 0.251391334566241
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 637.3298265392,
+              "dAlphaDtPerMinute": 0.21940934141666
+            }
+          ]
+        },
+        {
+          "id": "F1-beta-40",
+          "heatingRateKPerMinute": 40.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 569.4318993827,
+              "dAlphaDtPerMinute": 0.093368666954833
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 584.8516106902,
+              "dAlphaDtPerMinute": 0.172558059153555
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 594.5303252005,
+              "dAlphaDtPerMinute": 0.243548306595218
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 601.8078040138,
+              "dAlphaDtPerMinute": 0.307430859737983
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 607.7646075838,
+              "dAlphaDtPerMinute": 0.364587074038653
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 612.8947145693,
+              "dAlphaDtPerMinute": 0.415109840744794
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 617.4691035621,
+              "dAlphaDtPerMinute": 0.458925749956353
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 621.6555633777,
+              "dAlphaDtPerMinute": 0.495840596378913
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 625.5681699308,
+              "dAlphaDtPerMinute": 0.525552729690305
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 629.291312953,
+              "dAlphaDtPerMinute": 0.547651776257736
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 632.8929511792,
+              "dAlphaDtPerMinute": 0.561603196521061
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 636.4332308445,
+              "dAlphaDtPerMinute": 0.566720216936548
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 639.9713743147,
+              "dAlphaDtPerMinute": 0.562116325281147
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 643.5730293786,
+              "dAlphaDtPerMinute": 0.546627328394056
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 647.3208132209,
+              "dAlphaDtPerMinute": 0.518678599003431
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 651.3336809566,
+              "dAlphaDtPerMinute": 0.476042305317725
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 655.8110018359,
+              "dAlphaDtPerMinute": 0.415343208901837
+            }
+          ]
+        }
+      ]
+    },
+    "F2": {
+      "name": "single-step-f2",
+      "model": "F2",
+      "trueEa": 120.0,
+      "alphaGrid": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85
+      ],
+      "runs": [
+        {
+          "id": "F2-beta-5",
+          "heatingRateKPerMinute": 5.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 529.4696779619,
+              "dAlphaDtPerMinute": 0.0130954873247852
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 543.3651858566,
+              "dAlphaDtPerMinute": 0.0235994360884669
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 552.3272627227,
+              "dAlphaDtPerMinute": 0.0323915060655871
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 559.2655303799,
+              "dAlphaDtPerMinute": 0.0396791164448306
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 565.1243976644,
+              "dAlphaDtPerMinute": 0.0455720260585761
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 570.3404811384,
+              "dAlphaDtPerMinute": 0.0501428694626435
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 575.1592450682,
+              "dAlphaDtPerMinute": 0.0534460299793718
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 579.7397166513,
+              "dAlphaDtPerMinute": 0.0555257788914639
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 584.1984972628,
+              "dAlphaDtPerMinute": 0.0564204496980922
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 588.6321426815,
+              "dAlphaDtPerMinute": 0.0561649553828169
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 593.1311695545,
+              "dAlphaDtPerMinute": 0.0547925352919103
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 597.7915354164,
+              "dAlphaDtPerMinute": 0.0523361617533781
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 602.7274944437,
+              "dAlphaDtPerMinute": 0.0488299336913441
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 608.0904084914,
+              "dAlphaDtPerMinute": 0.0443106500893475
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 614.1023632595,
+              "dAlphaDtPerMinute": 0.0388200908182278
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 621.1263872676,
+              "dAlphaDtPerMinute": 0.0324086284181429
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 629.8403848434,
+              "dAlphaDtPerMinute": 0.0251420210204112
+            }
+          ]
+        },
+        {
+          "id": "F2-beta-10",
+          "heatingRateKPerMinute": 10.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 542.3361064624,
+              "dAlphaDtPerMinute": 0.0250020212186684
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 556.9005307649,
+              "dAlphaDtPerMinute": 0.045006106409037
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 566.3026230304,
+              "dAlphaDtPerMinute": 0.0617291094158534
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 573.5861545386,
+              "dAlphaDtPerMinute": 0.0755754271548314
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 579.7397138169,
+              "dAlphaDtPerMinute": 0.0867590189577754
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 585.2205637115,
+              "dAlphaDtPerMinute": 0.095421350199942
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 590.2859467426,
+              "dAlphaDtPerMinute": 0.101668391524253
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 595.1026351426,
+              "dAlphaDtPerMinute": 0.105586338052705
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 599.7930310345,
+              "dAlphaDtPerMinute": 0.107249810118788
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 604.4586250973,
+              "dAlphaDtPerMinute": 0.106726780996489
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 609.194688575,
+              "dAlphaDtPerMinute": 0.10408193300143
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 614.1023625606,
+              "dAlphaDtPerMinute": 0.099379429836636
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 619.3022137636,
+              "dAlphaDtPerMinute": 0.0926855913512062
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 624.9541369778,
+              "dAlphaDtPerMinute": 0.0840720169366606
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 631.2929059504,
+              "dAlphaDtPerMinute": 0.0736199322430996
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 638.7025252399,
+              "dAlphaDtPerMinute": 0.0614272204493
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 647.9005556844,
+              "dAlphaDtPerMinute": 0.0476217378394686
+            }
+          ]
+        },
+        {
+          "id": "F2-beta-20",
+          "heatingRateKPerMinute": 20.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 555.8213455742,
+              "dAlphaDtPerMinute": 0.0476848544918885
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 571.1030092662,
+              "dAlphaDtPerMinute": 0.0857376916837981
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 580.9775381641,
+              "dAlphaDtPerMinute": 0.11750747007223
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 588.6321349442,
+              "dAlphaDtPerMinute": 0.143782239440701
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 595.1026343189,
+              "dAlphaDtPerMinute": 0.16497864766884
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 600.8684234671,
+              "dAlphaDtPerMinute": 0.181372109132162
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 606.1993699253,
+              "dAlphaDtPerMinute": 0.193168965671817
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 611.2705530403,
+              "dAlphaDtPerMinute": 0.200536883467367
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 616.2106240704,
+              "dAlphaDtPerMinute": 0.203621126246897
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 621.1263796949,
+              "dAlphaDtPerMinute": 0.202553870231234
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 626.1182252836,
+              "dAlphaDtPerMinute": 0.197460916893922
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 631.292904157,
+              "dAlphaDtPerMinute": 0.188467014301963
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 636.7778282615,
+              "dAlphaDtPerMinute": 0.175701108398292
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 642.7421312901,
+              "dAlphaDtPerMinute": 0.159302301414005
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 649.4343747957,
+              "dAlphaDtPerMinute": 0.139428469444523
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 657.261371602,
+              "dAlphaDtPerMinute": 0.116269728489931
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 666.9837894364,
+              "dAlphaDtPerMinute": 0.0900743583214977
+            }
+          ]
+        },
+        {
+          "id": "F2-beta-40",
+          "heatingRateKPerMinute": 40.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 569.9700726665,
+              "dAlphaDtPerMinute": 0.0908485943199702
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 586.0219819319,
+              "dAlphaDtPerMinute": 0.163148009767525
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 596.4045965257,
+              "dAlphaDtPerMinute": 0.223427245045191
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 604.4586205271,
+              "dAlphaDtPerMinute": 0.273220510026803
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 611.2705492474,
+              "dAlphaDtPerMinute": 0.313338834512207
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 617.3435198729,
+              "dAlphaDtPerMinute": 0.344318325940773
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 622.9609195251,
+              "dAlphaDtPerMinute": 0.36656004451104
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 628.3067855013,
+              "dAlphaDtPerMinute": 0.3803902806745
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 633.5164765374,
+              "dAlphaDtPerMinute": 0.386091310828148
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 638.7025238599,
+              "dAlphaDtPerMinute": 0.383920109063996
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 643.9708844522,
+              "dAlphaDtPerMinute": 0.374121168430736
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 649.4343717996,
+              "dAlphaDtPerMinute": 0.356936845182022
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 655.2278206691,
+              "dAlphaDtPerMinute": 0.332617572972448
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 661.530421249,
+              "dAlphaDtPerMinute": 0.301433563385008
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 668.6057162215,
+              "dAlphaDtPerMinute": 0.263691209846055
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 676.8853785549,
+              "dAlphaDtPerMinute": 0.219759670096414
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 687.1770493119,
+              "dAlphaDtPerMinute": 0.170120556303481
+            }
+          ]
+        }
+      ]
+    },
+    "A2": {
+      "name": "single-step-a2",
+      "model": "A2",
+      "trueEa": 120.0,
+      "alphaGrid": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85
+      ],
+      "runs": [
+        {
+          "id": "A2-beta-5",
+          "heatingRateKPerMinute": 5.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 557.2523435822,
+              "dAlphaDtPerMinute": 0.0243039089624949
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 564.558264986,
+              "dAlphaDtPerMinute": 0.0461386521891532
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 569.0457167535,
+              "dAlphaDtPerMinute": 0.0662076541831915
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 572.3714608106,
+              "dAlphaDtPerMinute": 0.0846099970169341
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 575.063468224,
+              "dAlphaDtPerMinute": 0.10134943886407
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 577.3604460769,
+              "dAlphaDtPerMinute": 0.116386238103118
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 579.3921306844,
+              "dAlphaDtPerMinute": 0.129651809454033
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 581.2380733419,
+              "dAlphaDtPerMinute": 0.141052629275456
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 582.9518012479,
+              "dAlphaDtPerMinute": 0.150469914538388
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 584.5723436072,
+              "dAlphaDtPerMinute": 0.157755860330317
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 586.1306538347,
+              "dAlphaDtPerMinute": 0.162727856664542
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 587.6535382185,
+              "dAlphaDtPerMinute": 0.165157922014516
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 589.1667905318,
+              "dAlphaDtPerMinute": 0.164757206973254
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 590.6983427016,
+              "dAlphaDtPerMinute": 0.161150712794547
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 592.2826460343,
+              "dAlphaDtPerMinute": 0.153834754497058
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 593.9684828216,
+              "dAlphaDtPerMinute": 0.142098892256389
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 595.8367311086,
+              "dAlphaDtPerMinute": 0.124867841746328
+            }
+          ]
+        },
+        {
+          "id": "A2-beta-10",
+          "heatingRateKPerMinute": 10.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 571.4723476125,
+              "dAlphaDtPerMinute": 0.0462981810745928
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 579.1449839779,
+              "dAlphaDtPerMinute": 0.0878417136856207
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 583.8598595537,
+              "dAlphaDtPerMinute": 0.126005381414045
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 587.3552665255,
+              "dAlphaDtPerMinute": 0.160986107121786
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 590.1852505037,
+              "dAlphaDtPerMinute": 0.192794733550359
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 592.6004581146,
+              "dAlphaDtPerMinute": 0.221358729538925
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 594.7370593439,
+              "dAlphaDtPerMinute": 0.246549160757342
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 596.6786381457,
+              "dAlphaDtPerMinute": 0.268190099427942
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 598.4813998947,
+              "dAlphaDtPerMinute": 0.286056818945516
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 600.1863746756,
+              "dAlphaDtPerMinute": 0.299869783942681
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 601.826069231,
+              "dAlphaDtPerMinute": 0.309282706608997
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 603.428683469,
+              "dAlphaDtPerMinute": 0.313863580591606
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 605.0213540953,
+              "dAlphaDtPerMinute": 0.313064703785681
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 606.6334824301,
+              "dAlphaDtPerMinute": 0.306174875575858
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 608.3013223438,
+              "dAlphaDtPerMinute": 0.292238415112038
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 610.0763031327,
+              "dAlphaDtPerMinute": 0.269908163000582
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 612.0435963079,
+              "dAlphaDtPerMinute": 0.237143864614207
+            }
+          ]
+        },
+        {
+          "id": "A2-beta-20",
+          "heatingRateKPerMinute": 20.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 586.4101965576,
+              "dAlphaDtPerMinute": 0.0880970870978957
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 594.47711845,
+              "dAlphaDtPerMinute": 0.167045213210704
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 599.4367428636,
+              "dAlphaDtPerMinute": 0.239530417938164
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 603.1147731684,
+              "dAlphaDtPerMinute": 0.305942639015037
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 606.0933795093,
+              "dAlphaDtPerMinute": 0.366311129722166
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 608.6359177085,
+              "dAlphaDtPerMinute": 0.420502500012253
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 610.8855955581,
+              "dAlphaDtPerMinute": 0.468276743411717
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 612.9302474894,
+              "dAlphaDtPerMinute": 0.509302080272737
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 614.8289906905,
+              "dAlphaDtPerMinute": 0.543154532676457
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 616.6249877975,
+              "dAlphaDtPerMinute": 0.569305748334539
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 618.3524527041,
+              "dAlphaDtPerMinute": 0.587100724281128
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 620.0410596428,
+              "dAlphaDtPerMinute": 0.595721373807302
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 621.7194023482,
+              "dAlphaDtPerMinute": 0.594130773492202
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 623.4184639906,
+              "dAlphaDtPerMinute": 0.58098183411269
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 625.1764772085,
+              "dAlphaDtPerMinute": 0.554464382261303
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 627.0476419741,
+              "dAlphaDtPerMinute": 0.512025457642211
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 629.1218975818,
+              "dAlphaDtPerMinute": 0.449801511456039
+            }
+          ]
+        },
+        {
+          "id": "A2-beta-40",
+          "heatingRateKPerMinute": 40.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 602.1202268225,
+              "dAlphaDtPerMinute": 0.167434747209518
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 610.6118869753,
+              "dAlphaDtPerMinute": 0.317279578018125
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 615.83530716,
+              "dAlphaDtPerMinute": 0.454777691512034
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 619.7102927407,
+              "dAlphaDtPerMinute": 0.580701630384141
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 622.8492202182,
+              "dAlphaDtPerMinute": 0.695122982597678
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 625.5291781034,
+              "dAlphaDtPerMinute": 0.797798785424414
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 627.9009124303,
+              "dAlphaDtPerMinute": 0.888282279956832
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 630.0568442497,
+              "dAlphaDtPerMinute": 0.965949091265012
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 632.0592372989,
+              "dAlphaDtPerMinute": 1.03000092137018
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 633.9535527006,
+              "dAlphaDtPerMinute": 1.07944066110756
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 635.7758254297,
+              "dAlphaDtPerMinute": 1.11303039816947
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 637.5573572082,
+              "dAlphaDtPerMinute": 1.12922460525123
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 639.328289176,
+              "dAlphaDtPerMinute": 1.12606188702665
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 641.1213196879,
+              "dAlphaDtPerMinute": 1.10099451704945
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 642.9768118458,
+              "dAlphaDtPerMinute": 1.05059824269755
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 644.9520105046,
+              "dAlphaDtPerMinute": 0.970043489306458
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 647.1419163388,
+              "dAlphaDtPerMinute": 0.852020766625284
+            }
+          ]
+        }
+      ]
+    },
+    "A3": {
+      "name": "single-step-a3",
+      "model": "A3",
+      "trueEa": 120.0,
+      "alphaGrid": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85
+      ],
+      "runs": [
+        {
+          "id": "A3-beta-5",
+          "heatingRateKPerMinute": 5.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 567.1054765649,
+              "dAlphaDtPerMinute": 0.0348503320602522
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 572.1741838139,
+              "dAlphaDtPerMinute": 0.0668420067948998
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 575.262328792,
+              "dAlphaDtPerMinute": 0.0964978706568113
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 577.5391519287,
+              "dAlphaDtPerMinute": 0.12385988570067
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 579.3748751289,
+              "dAlphaDtPerMinute": 0.148881765241603
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 580.9362258941,
+              "dAlphaDtPerMinute": 0.171472611570362
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 582.3134525107,
+              "dAlphaDtPerMinute": 0.191507422670776
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 583.5617286118,
+              "dAlphaDtPerMinute": 0.208829207906611
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 584.7180195602,
+              "dAlphaDtPerMinute": 0.223245792007345
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 585.8092015016,
+              "dAlphaDtPerMinute": 0.234523649507489
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 586.8564237511,
+              "dAlphaDtPerMinute": 0.242377109632238
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 587.8779127692,
+              "dAlphaDtPerMinute": 0.246452848041647
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 588.8910776535,
+              "dAlphaDtPerMinute": 0.246305427789706
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 589.9146175504,
+              "dAlphaDtPerMinute": 0.241358258173099
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 590.9714290829,
+              "dAlphaDtPerMinute": 0.230838174234331
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 592.0937652525,
+              "dAlphaDtPerMinute": 0.213655865733892
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 593.3349501457,
+              "dAlphaDtPerMinute": 0.188163285433333
+            }
+          ]
+        },
+        {
+          "id": "A3-beta-10",
+          "heatingRateKPerMinute": 10.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 581.8210614839,
+              "dAlphaDtPerMinute": 0.0663367860236207
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 587.1479208288,
+              "dAlphaDtPerMinute": 0.127181327142492
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 590.3943420122,
+              "dAlphaDtPerMinute": 0.183562917071738
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 592.7883693388,
+              "dAlphaDtPerMinute": 0.235569666257565
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 594.7189184707,
+              "dAlphaDtPerMinute": 0.283117802308979
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 596.3611400205,
+              "dAlphaDtPerMinute": 0.326036937761497
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 597.8098692324,
+              "dAlphaDtPerMinute": 0.364091365121922
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 599.1230799272,
+              "dAlphaDtPerMinute": 0.396984008475106
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 600.3396536882,
+              "dAlphaDtPerMinute": 0.424351311250017
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 601.4878106895,
+              "dAlphaDtPerMinute": 0.445750027664572
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 602.5898115875,
+              "dAlphaDtPerMinute": 0.460638710132671
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 603.6648230312,
+              "dAlphaDtPerMinute": 0.468346947658905
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 604.7311581672,
+              "dAlphaDtPerMinute": 0.4680293915764
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 605.8084950799,
+              "dAlphaDtPerMinute": 0.458591691671508
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 606.9209491706,
+              "dAlphaDtPerMinute": 0.438566535019482
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 608.102472338,
+              "dAlphaDtPerMinute": 0.405886092849727
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 609.4092350261,
+              "dAlphaDtPerMinute": 0.357422340634809
+            }
+          ]
+        },
+        {
+          "id": "A3-beta-20",
+          "heatingRateKPerMinute": 20.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 597.2919113037,
+              "dAlphaDtPerMinute": 0.126123600087566
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 602.8965711249,
+              "dAlphaDtPerMinute": 0.241703068002079
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 606.3134577197,
+              "dAlphaDtPerMinute": 0.348764609941712
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 608.8337673196,
+              "dAlphaDtPerMinute": 0.447491747726397
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 610.8664969651,
+              "dAlphaDtPerMinute": 0.537733290768027
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 612.5958827342,
+              "dAlphaDtPerMinute": 0.619170884782914
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 614.121668538,
+              "dAlphaDtPerMinute": 0.691360102197175
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 615.5049127477,
+              "dAlphaDtPerMinute": 0.753741475788317
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 616.7864616634,
+              "dAlphaDtPerMinute": 0.805625449835749
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 617.9960723035,
+              "dAlphaDtPerMinute": 0.846174493641028
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 619.1571485635,
+              "dAlphaDtPerMinute": 0.874362085874852
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 620.2898883812,
+              "dAlphaDtPerMinute": 0.888918406143431
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 621.4135802128,
+              "dAlphaDtPerMinute": 0.888241284603838
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 622.548958271,
+              "dAlphaDtPerMinute": 0.870256396985921
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 623.7214535421,
+              "dAlphaDtPerMinute": 0.832182691528913
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 624.9668721621,
+              "dAlphaDtPerMinute": 0.770100494974492
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 626.3443922088,
+              "dAlphaDtPerMinute": 0.678078576959516
+            }
+          ]
+        },
+        {
+          "id": "A3-beta-40",
+          "heatingRateKPerMinute": 40.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 613.5761265619,
+              "dAlphaDtPerMinute": 0.23950128667342
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 619.4803479772,
+              "dAlphaDtPerMinute": 0.458777592350666
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 623.0811633181,
+              "dAlphaDtPerMinute": 0.661814517212128
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 625.7377518964,
+              "dAlphaDtPerMinute": 0.84899123377353
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 627.8807658581,
+              "dAlphaDtPerMinute": 1.02003675799277
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 629.7042513857,
+              "dAlphaDtPerMinute": 1.17435821496028
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 631.3132696978,
+              "dAlphaDtPerMinute": 1.31112044531815
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 632.7721153119,
+              "dAlphaDtPerMinute": 1.42926719347168
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 634.1238718957,
+              "dAlphaDtPerMinute": 1.5274984751032
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 635.3998703119,
+              "dAlphaDtPerMinute": 1.60422964241764
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 636.6247733889,
+              "dAlphaDtPerMinute": 1.65751861894397
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 637.8198978412,
+              "dAlphaDtPerMinute": 1.6849638837775
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 639.0055772324,
+              "dAlphaDtPerMinute": 1.68353256449938
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 640.2036968377,
+              "dAlphaDtPerMinute": 1.64929875875802
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 641.4410844147,
+              "dAlphaDtPerMinute": 1.57699713406749
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 642.7555587352,
+              "dAlphaDtPerMinute": 1.45920844115345
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 644.2096340439,
+              "dAlphaDtPerMinute": 1.28470551021177
+            }
+          ]
+        }
+      ]
+    },
+    "R2": {
+      "name": "single-step-r2",
+      "model": "R2",
+      "trueEa": 120.0,
+      "alphaGrid": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85
+      ],
+      "runs": [
+        {
+          "id": "R2-beta-5",
+          "heatingRateKPerMinute": 5.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 516.5139931185,
+              "dAlphaDtPerMinute": 0.014276651213555
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 529.0112241998,
+              "dAlphaDtPerMinute": 0.0268884847260354
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 536.7093698197,
+              "dAlphaDtPerMinute": 0.0386457293987102
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 542.3919211832,
+              "dAlphaDtPerMinute": 0.0496926568396037
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 546.9560307682,
+              "dAlphaDtPerMinute": 0.0600772432525701
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 550.8095574756,
+              "dAlphaDtPerMinute": 0.069807616708622
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 554.1741691119,
+              "dAlphaDtPerMinute": 0.078868032451575
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 557.1848944294,
+              "dAlphaDtPerMinute": 0.087224046545519
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 559.9310465039,
+              "dAlphaDtPerMinute": 0.0948231493618962
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 562.4757878376,
+              "dAlphaDtPerMinute": 0.101592825671785
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 564.8665521617,
+              "dAlphaDtPerMinute": 0.107435830008653
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 567.1412235778,
+              "dAlphaDtPerMinute": 0.112222078632847
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 569.3322636513,
+              "dAlphaDtPerMinute": 0.11577511057982
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 571.4700231862,
+              "dAlphaDtPerMinute": 0.117849038054117
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 573.5861616238,
+              "dAlphaDtPerMinute": 0.118086641632365
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 575.7185779608,
+              "dAlphaDtPerMinute": 0.115936844000769
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 577.9209736057,
+              "dAlphaDtPerMinute": 0.110469539322249
+            }
+          ]
+        },
+        {
+          "id": "R2-beta-10",
+          "heatingRateKPerMinute": 10.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 528.7713861013,
+              "dAlphaDtPerMinute": 0.0272855455081489
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 541.8558617233,
+              "dAlphaDtPerMinute": 0.0513376301336453
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 549.9222745829,
+              "dAlphaDtPerMinute": 0.073739891099252
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 555.8798715925,
+              "dAlphaDtPerMinute": 0.0947753835092316
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 560.6668542958,
+              "dAlphaDtPerMinute": 0.114539380636219
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 564.7099206772,
+              "dAlphaDtPerMinute": 0.133049766053018
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 568.2410410746,
+              "dAlphaDtPerMinute": 0.150278152850764
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 571.4015631076,
+              "dAlphaDtPerMinute": 0.166160168221032
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 574.2850011164,
+              "dAlphaDtPerMinute": 0.180596778884595
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 576.9575303092,
+              "dAlphaDtPerMinute": 0.193450919728862
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 579.4688363128,
+              "dAlphaDtPerMinute": 0.204538133821586
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 581.8586430536,
+              "dAlphaDtPerMinute": 0.21361167535385
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 584.1609942074,
+              "dAlphaDtPerMinute": 0.220336457829859
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 586.4077427757,
+              "dAlphaDtPerMinute": 0.224245402418349
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 588.6321426773,
+              "dAlphaDtPerMinute": 0.224659821492659
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 590.8740311887,
+              "dAlphaDtPerMinute": 0.220532571655159
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 593.1898854359,
+              "dAlphaDtPerMinute": 0.210096114007356
+            }
+          ]
+        },
+        {
+          "id": "R2-beta-20",
+          "heatingRateKPerMinute": 20.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 541.6046358937,
+              "dAlphaDtPerMinute": 0.0520967493888099
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 555.3177483844,
+              "dAlphaDtPerMinute": 0.0979169203048302
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 563.7788878673,
+              "dAlphaDtPerMinute": 0.14055444096291
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 570.0315114991,
+              "dAlphaDtPerMinute": 0.180564045823936
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 575.0577057461,
+              "dAlphaDtPerMinute": 0.218134869621452
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 579.3042964972,
+              "dAlphaDtPerMinute": 0.253305569412246
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 583.0142819921,
+              "dAlphaDtPerMinute": 0.286025378070857
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 586.335779573,
+              "dAlphaDtPerMinute": 0.316174369037064
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 589.3668171887,
+              "dAlphaDtPerMinute": 0.343566328085827
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 592.1767589303,
+              "dAlphaDtPerMinute": 0.36794203848371
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 594.8177367325,
+              "dAlphaDtPerMinute": 0.388952583424229
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 597.3314230739,
+              "dAlphaDtPerMinute": 0.406130166091715
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 599.7535746603,
+              "dAlphaDtPerMinute": 0.418839534558092
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 602.1176501951,
+              "dAlphaDtPerMinute": 0.426194429731071
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 604.4586251026,
+              "dAlphaDtPerMinute": 0.426907124075954
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 606.8184204902,
+              "dAlphaDtPerMinute": 0.418990285464184
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 609.2565083613,
+              "dAlphaDtPerMinute": 0.399089178625601
+            }
+          ]
+        },
+        {
+          "id": "R2-beta-40",
+          "heatingRateKPerMinute": 40.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 555.0543239015,
+              "dAlphaDtPerMinute": 0.0993668291316796
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 569.4414286726,
+              "dAlphaDtPerMinute": 0.186557626724426
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 578.326271936,
+              "dAlphaDtPerMinute": 0.267613040663978
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 584.8958571096,
+              "dAlphaDtPerMinute": 0.34362003201837
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 590.1791870009,
+              "dAlphaDtPerMinute": 0.414953107016892
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 594.6446839716,
+              "dAlphaDtPerMinute": 0.481695671292197
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 598.5471457324,
+              "dAlphaDtPerMinute": 0.543757553627576
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 602.0419259793,
+              "dAlphaDtPerMinute": 0.600915505270772
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 605.2318931679,
+              "dAlphaDtPerMinute": 0.652819977890748
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 608.189857703,
+              "dAlphaDtPerMinute": 0.698982168933238
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 610.9705494668,
+              "dAlphaDtPerMinute": 0.738742287852201
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 613.6177558172,
+              "dAlphaDtPerMinute": 0.77121529724202
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 616.1690578805,
+              "dAlphaDtPerMinute": 0.795198014525142
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 618.6596606638,
+              "dAlphaDtPerMinute": 0.80901159235246
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 621.1263796942,
+              "dAlphaDtPerMinute": 0.810215480903814
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 623.6133878052,
+              "dAlphaDtPerMinute": 0.795043049570419
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 626.1833980588,
+              "dAlphaDtPerMinute": 0.757135622312773
+            }
+          ]
+        }
+      ]
+    },
+    "R3": {
+      "name": "single-step-r3",
+      "model": "R3",
+      "trueEa": 120.0,
+      "alphaGrid": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85
+      ],
+      "runs": [
+        {
+          "id": "R3-beta-5",
+          "heatingRateKPerMinute": 5.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 509.6675814418,
+              "dAlphaDtPerMinute": 0.0145878313917971
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 521.9210342555,
+              "dAlphaDtPerMinute": 0.0273571435439392
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 529.5041784641,
+              "dAlphaDtPerMinute": 0.0391302840019878
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 535.1303334004,
+              "dAlphaDtPerMinute": 0.0500513591940844
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 539.6741307074,
+              "dAlphaDtPerMinute": 0.0601656665496462
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 543.5335124845,
+              "dAlphaDtPerMinute": 0.0694772047426616
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 546.9251976137,
+              "dAlphaDtPerMinute": 0.0779650820572785
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 549.9817367567,
+              "dAlphaDtPerMinute": 0.0855888988692908
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 552.7914542837,
+              "dAlphaDtPerMinute": 0.0922895481245824
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 555.4175730383,
+              "dAlphaDtPerMinute": 0.0979872885434674
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 557.9085518507,
+              "dAlphaDtPerMinute": 0.102577421460055
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 560.3043019219,
+              "dAlphaDtPerMinute": 0.105922495858725
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 562.6406114194,
+              "dAlphaDtPerMinute": 0.107839819712205
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 564.9530197755,
+              "dAlphaDtPerMinute": 0.108080330296444
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 567.2814007476,
+              "dAlphaDtPerMinute": 0.106291179620617
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 569.6773158475,
+              "dAlphaDtPerMinute": 0.101943804077008
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 572.219404823,
+              "dAlphaDtPerMinute": 0.0941777430522089
+            }
+          ]
+        },
+        {
+          "id": "R3-beta-10",
+          "heatingRateKPerMinute": 10.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 521.6088604927,
+              "dAlphaDtPerMinute": 0.0278957030000569
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 534.4308886338,
+              "dAlphaDtPerMinute": 0.0522622203337944
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 542.3722354961,
+              "dAlphaDtPerMinute": 0.0747076355972111
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 548.267297536,
+              "dAlphaDtPerMinute": 0.0955150854533074
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 553.0302030794,
+              "dAlphaDtPerMinute": 0.114774835265114
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 557.0770494287,
+              "dAlphaDtPerMinute": 0.13249701596537
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 560.6345171166,
+              "dAlphaDtPerMinute": 0.148643592669795
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 563.8412823344,
+              "dAlphaDtPerMinute": 0.163138890382851
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 566.7897798704,
+              "dAlphaDtPerMinute": 0.175871366995428
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 569.5462160103,
+              "dAlphaDtPerMinute": 0.186690200414992
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 572.1613300494,
+              "dAlphaDtPerMinute": 0.195396727735993
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 574.6769620798,
+              "dAlphaDtPerMinute": 0.201730172129609
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 577.1306444187,
+              "dAlphaDtPerMinute": 0.205343580179939
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 579.5596727583,
+              "dAlphaDtPerMinute": 0.205763731102092
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 582.005927087,
+              "dAlphaDtPerMinute": 0.20232009688393
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 584.5236106197,
+              "dAlphaDtPerMinute": 0.19400819314505
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 587.1954110575,
+              "dAlphaDtPerMinute": 0.17919249277666
+            }
+          ]
+        },
+        {
+          "id": "R3-beta-20",
+          "heatingRateKPerMinute": 20.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 534.1040755669,
+              "dAlphaDtPerMinute": 0.0532924160428376
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 547.5342792571,
+              "dAlphaDtPerMinute": 0.0997397617438677
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 555.8592392962,
+              "dAlphaDtPerMinute": 0.142485027379667
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 562.0424864068,
+              "dAlphaDtPerMinute": 0.18208389146349
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 567.0403569027,
+              "dAlphaDtPerMinute": 0.21871628698618
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 571.288335492,
+              "dAlphaDtPerMinute": 0.252406448739672
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 575.0237404626,
+              "dAlphaDtPerMinute": 0.283085396306411
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 578.3918128758,
+              "dAlphaDtPerMinute": 0.310611868043012
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 581.4893824019,
+              "dAlphaDtPerMinute": 0.334775707942674
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 584.3858332927,
+              "dAlphaDtPerMinute": 0.355291840364012
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 587.1343748745,
+              "dAlphaDtPerMinute": 0.371784230951943
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 589.7788948304,
+              "dAlphaDtPerMinute": 0.383758464329285
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 592.3587983669,
+              "dAlphaDtPerMinute": 0.390556485995992
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 594.9132725599,
+              "dAlphaDtPerMinute": 0.391280374122677
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 597.4863600215,
+              "dAlphaDtPerMinute": 0.384657562497601
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 600.1350957713,
+              "dAlphaDtPerMinute": 0.368781289548478
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 602.9465503045,
+              "dAlphaDtPerMinute": 0.340546969226589
+            }
+          ]
+        },
+        {
+          "id": "R3-beta-40",
+          "heatingRateKPerMinute": 40.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 547.1917872462,
+              "dAlphaDtPerMinute": 0.101708476069921
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 561.2734688318,
+              "dAlphaDtPerMinute": 0.190148623637906
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 570.0098511651,
+              "dAlphaDtPerMinute": 0.271459877133179
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 576.5024321061,
+              "dAlphaDtPerMinute": 0.346732257716626
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 581.7526664658,
+              "dAlphaDtPerMinute": 0.416323923751418
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 586.2167755367,
+              "dAlphaDtPerMinute": 0.480290700404774
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 590.1434868197,
+              "dAlphaDtPerMinute": 0.53850871760967
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 593.6850357885,
+              "dAlphaDtPerMinute": 0.590714155815559
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 596.9429929595,
+              "dAlphaDtPerMinute": 0.636512492847035
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 599.9901362242,
+              "dAlphaDtPerMinute": 0.675365425608925
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 602.8823186078,
+              "dAlphaDtPerMinute": 0.706562022540874
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 605.6656370843,
+              "dAlphaDtPerMinute": 0.729166486970059
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 608.3815056673,
+              "dAlphaDtPerMinute": 0.741932258455021
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 611.0711501252,
+              "dAlphaDtPerMinute": 0.743157893534244
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 613.7809393666,
+              "dAlphaDtPerMinute": 0.730431279232462
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 616.5709688659,
+              "dAlphaDtPerMinute": 0.700137774535667
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 619.5330388948,
+              "dAlphaDtPerMinute": 0.646391768947816
+            }
+          ]
+        }
+      ]
+    },
+    "D3": {
+      "name": "single-step-d3",
+      "model": "D3",
+      "trueEa": 120.0,
+      "alphaGrid": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85
+      ],
+      "runs": [
+        {
+          "id": "D3-beta-5",
+          "heatingRateKPerMinute": 5.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 481.3805368541,
+              "dAlphaDtPerMinute": 0.0081480411316238
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 503.7868722115,
+              "dAlphaDtPerMinute": 0.014648596969487
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 518.137796467,
+              "dAlphaDtPerMinute": 0.0204047108130172
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 529.0347568284,
+              "dAlphaDtPerMinute": 0.0255867535286101
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 537.995135539,
+              "dAlphaDtPerMinute": 0.0302647455710819
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 545.7206151242,
+              "dAlphaDtPerMinute": 0.0344698549677501
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 552.5986705597,
+              "dAlphaDtPerMinute": 0.0382124342581917
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 558.8694503438,
+              "dAlphaDtPerMinute": 0.0414887097134748
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 564.6953383737,
+              "dAlphaDtPerMinute": 0.0442834209196811
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 570.1945691652,
+              "dAlphaDtPerMinute": 0.0465701091490862
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 575.459692061,
+              "dAlphaDtPerMinute": 0.0483099897756184
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 580.5690197792,
+              "dAlphaDtPerMinute": 0.0494491142166462
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 585.5950714171,
+              "dAlphaDtPerMinute": 0.0499133070583521
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 590.6125010314,
+              "dAlphaDtPerMinute": 0.0495993786697963
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 595.7081230078,
+              "dAlphaDtPerMinute": 0.0483593786934629
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 600.9977072934,
+              "dAlphaDtPerMinute": 0.0459701634720413
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 606.6618590659,
+              "dAlphaDtPerMinute": 0.0420672585896134
+            }
+          ]
+        },
+        {
+          "id": "D3-beta-10",
+          "heatingRateKPerMinute": 10.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 492.0577863008,
+              "dAlphaDtPerMinute": 0.0156169865603691
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 515.4597775649,
+              "dAlphaDtPerMinute": 0.0280252266488271
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 530.470747137,
+              "dAlphaDtPerMinute": 0.0389923917846411
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 541.88050736,
+              "dAlphaDtPerMinute": 0.0488521567358404
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 551.2700376696,
+              "dAlphaDtPerMinute": 0.0577421946998082
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 559.3709442513,
+              "dAlphaDtPerMinute": 0.0657244983153463
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 566.5874501389,
+              "dAlphaDtPerMinute": 0.0728205498551007
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 573.1702550787,
+              "dAlphaDtPerMinute": 0.0790245849728621
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 579.2889726067,
+              "dAlphaDtPerMinute": 0.0843086616143161
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 585.0672145335,
+              "dAlphaDtPerMinute": 0.0886234516616647
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 590.6018356839,
+              "dAlphaDtPerMinute": 0.0918961120014586
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 595.9748913315,
+              "dAlphaDtPerMinute": 0.094024944442119
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 601.2624917706,
+              "dAlphaDtPerMinute": 0.0948698987656582
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 606.543114626,
+              "dAlphaDtPerMinute": 0.0942359055512783
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 611.9081701864,
+              "dAlphaDtPerMinute": 0.0918431064560847
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 617.4797233033,
+              "dAlphaDtPerMinute": 0.0872692567014344
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 623.4483691225,
+              "dAlphaDtPerMinute": 0.0798244967307754
+            }
+          ]
+        },
+        {
+          "id": "D3-beta-20",
+          "heatingRateKPerMinute": 20.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 503.2041776307,
+              "dAlphaDtPerMinute": 0.0299063661520738
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 527.6682358248,
+              "dAlphaDtPerMinute": 0.0535663874802446
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 543.3848211143,
+              "dAlphaDtPerMinute": 0.0744386289669978
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 555.3436014021,
+              "dAlphaDtPerMinute": 0.0931762035049917
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 565.1931350212,
+              "dAlphaDtPerMinute": 0.110049653527195
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 573.6968478217,
+              "dAlphaDtPerMinute": 0.125182120297112
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 581.276798957,
+              "dAlphaDtPerMinute": 0.138618026579028
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 588.1949311277,
+              "dAlphaDtPerMinute": 0.15034923378849
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 594.6285671857,
+              "dAlphaDtPerMinute": 0.160324805352382
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 600.7070684535,
+              "dAlphaDtPerMinute": 0.168453048483031
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 606.5318866911,
+              "dAlphaDtPerMinute": 0.174597354544426
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 612.189103824,
+              "dAlphaDtPerMinute": 0.178566434621413
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 617.7586804606,
+              "dAlphaDtPerMinute": 0.180096214274405
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 623.3232181527,
+              "dAlphaDtPerMinute": 0.178818522240407
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 628.9790893059,
+              "dAlphaDtPerMinute": 0.17420476154369
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 634.8551638776,
+              "dAlphaDtPerMinute": 0.165457069676774
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 641.1528816459,
+              "dAlphaDtPerMinute": 0.151271735623384
+            }
+          ]
+        },
+        {
+          "id": "D3-beta-40",
+          "heatingRateKPerMinute": 40.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 514.8506513996,
+              "dAlphaDtPerMinute": 0.0572186041731553
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 540.4491371546,
+              "dAlphaDtPerMinute": 0.102284245519935
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 556.9211122961,
+              "dAlphaDtPerMinute": 0.141960424750833
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 569.4685590936,
+              "dAlphaDtPerMinute": 0.177524877621415
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 579.8119217924,
+              "dAlphaDtPerMinute": 0.209508927242792
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 588.7485024386,
+              "dAlphaDtPerMinute": 0.238156885356745
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 596.7193758449,
+              "dAlphaDtPerMinute": 0.263560295298157
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 603.9984693274,
+              "dAlphaDtPerMinute": 0.285709192508495
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 610.7713529964,
+              "dAlphaDtPerMinute": 0.304511353634786
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 617.1735277639,
+              "dAlphaDtPerMinute": 0.319796687571315
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 623.3113841743,
+              "dAlphaDtPerMinute": 0.331309688537138
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 629.2753156673,
+              "dAlphaDtPerMinute": 0.338691044758019
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 635.1494378067,
+              "dAlphaDtPerMinute": 0.341443776649973
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 641.0208000824,
+              "dAlphaDtPerMinute": 0.33887406827493
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 646.9911448485,
+              "dAlphaDtPerMinute": 0.329985070189745
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 653.1967251916,
+              "dAlphaDtPerMinute": 0.313271540144248
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 659.8507412102,
+              "dAlphaDtPerMinute": 0.286273318857285
+            }
+          ]
+        }
+      ]
+    },
+    "Bna": {
+      "name": "single-step-bna",
+      "model": "Bna",
+      "trueEa": 120.0,
+      "alphaGrid": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85
+      ],
+      "runs": [
+        {
+          "id": "Bna-beta-5",
+          "heatingRateKPerMinute": 5.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 571.7435680091,
+              "dAlphaDtPerMinute": 0.0225451683307569
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 579.7191853869,
+              "dAlphaDtPerMinute": 0.0416076332856248
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 584.7641119937,
+              "dAlphaDtPerMinute": 0.0579779849597983
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 588.6180471641,
+              "dAlphaDtPerMinute": 0.0718489442522685
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 591.8380001559,
+              "dAlphaDtPerMinute": 0.0833235520221947
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 594.6786126998,
+              "dAlphaDtPerMinute": 0.0924704155512853
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 597.2813574058,
+              "dAlphaDtPerMinute": 0.0993412753194344
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 599.7365120149,
+              "dAlphaDtPerMinute": 0.103978413769563
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 602.1089850094,
+              "dAlphaDtPerMinute": 0.106418620100343
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 604.4512161243,
+              "dAlphaDtPerMinute": 0.10669554990959
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 606.8110012014,
+              "dAlphaDtPerMinute": 0.104841392837017
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 609.2375843159,
+              "dAlphaDtPerMinute": 0.10088820020125
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 611.7881255762,
+              "dAlphaDtPerMinute": 0.0948692522002525
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 614.5368034477,
+              "dAlphaDtPerMinute": 0.0868206506028621
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 617.590685223,
+              "dAlphaDtPerMinute": 0.0767835379513385
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 621.1224914289,
+              "dAlphaDtPerMinute": 0.0648078107960415
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 625.4508360853,
+              "dAlphaDtPerMinute": 0.0509589258883603
+            }
+          ]
+        },
+        {
+          "id": "Bna-beta-10",
+          "heatingRateKPerMinute": 10.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 586.6952641491,
+              "dAlphaDtPerMinute": 0.0428984520184753
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 595.0810424841,
+              "dAlphaDtPerMinute": 0.0791200968060564
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 600.3881486364,
+              "dAlphaDtPerMinute": 0.110205624780195
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 604.4437988377,
+              "dAlphaDtPerMinute": 0.136530293972924
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 607.8332151971,
+              "dAlphaDtPerMinute": 0.158294558540675
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 610.8240514287,
+              "dAlphaDtPerMinute": 0.175632092503552
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 613.5650265028,
+              "dAlphaDtPerMinute": 0.188643498339357
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 616.1510889896,
+              "dAlphaDtPerMinute": 0.19741105795296
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 618.650531339,
+              "dAlphaDtPerMinute": 0.202006294335943
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 621.1185724774,
+              "dAlphaDtPerMinute": 0.202494718701916
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 623.6055675261,
+              "dAlphaDtPerMinute": 0.198938904192741
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 626.1634448215,
+              "dAlphaDtPerMinute": 0.191401215980001
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 628.8525057361,
+              "dAlphaDtPerMinute": 0.179946301260543
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 631.7510675371,
+              "dAlphaDtPerMinute": 0.164644403197003
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 634.9722232007,
+              "dAlphaDtPerMinute": 0.145575571753431
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 638.6984068651,
+              "dAlphaDtPerMinute": 0.122836541531338
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 643.2664218506,
+              "dAlphaDtPerMinute": 0.0965548780478176
+            }
+          ]
+        },
+        {
+          "id": "Bna-beta-20",
+          "heatingRateKPerMinute": 20.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 602.4202036117,
+              "dAlphaDtPerMinute": 0.0815296842955188
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 611.2478339104,
+              "dAlphaDtPerMinute": 0.150270729757362
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 616.8375515735,
+              "dAlphaDtPerMinute": 0.209223163436066
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 621.1107525317,
+              "dAlphaDtPerMinute": 0.25911742280248
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 624.6830326605,
+              "dAlphaDtPerMinute": 0.30034343562256
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 627.8360156581,
+              "dAlphaDtPerMinute": 0.333161068637019
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 630.7262356732,
+              "dAlphaDtPerMinute": 0.357765894003678
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 633.4536794646,
+              "dAlphaDtPerMinute": 0.374317972968302
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 636.0902920536,
+              "dAlphaDtPerMinute": 0.382956307942386
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 638.694286041,
+              "dAlphaDtPerMinute": 0.383808230931145
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 641.3187877711,
+              "dAlphaDtPerMinute": 0.376995366627048
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 644.0186186751,
+              "dAlphaDtPerMinute": 0.362638826449313
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 646.8574975773,
+              "dAlphaDtPerMinute": 0.340864307118464
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 649.9182196325,
+              "dAlphaDtPerMinute": 0.311808264106318
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 653.3203764269,
+              "dAlphaDtPerMinute": 0.275625978042585
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 657.257021228,
+              "dAlphaDtPerMinute": 0.232505660971701
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 662.0845849843,
+              "dAlphaDtPerMinute": 0.182694743491567
+            }
+          ]
+        },
+        {
+          "id": "Bna-beta-40",
+          "heatingRateKPerMinute": 40.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 618.9784415224,
+              "dAlphaDtPerMinute": 0.154757761125829
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 628.2828165783,
+              "dAlphaDtPerMinute": 0.285042808901246
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 634.1777622747,
+              "dAlphaDtPerMinute": 0.396693992364058
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 638.6860344179,
+              "dAlphaDtPerMinute": 0.49113112974677
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 642.4559881617,
+              "dAlphaDtPerMinute": 0.569112327384184
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 645.7843036742,
+              "dAlphaDtPerMinute": 0.631142204488149
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 648.8359700471,
+              "dAlphaDtPerMinute": 0.677601163298938
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 651.7163921462,
+              "dAlphaDtPerMinute": 0.708799856583452
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 654.5014764378,
+              "dAlphaDtPerMinute": 0.725008583708356
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 657.2526618031,
+              "dAlphaDtPerMinute": 0.726474372281058
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 660.0260784411,
+              "dAlphaDtPerMinute": 0.713433526419972
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 662.8796877449,
+              "dAlphaDtPerMinute": 0.686121166860654
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 665.8809131202,
+              "dAlphaDtPerMinute": 0.644781403995321
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 669.1174003693,
+              "dAlphaDtPerMinute": 0.589678884009608
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 672.7158329832,
+              "dAlphaDtPerMinute": 0.52111520645678
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 676.8807804747,
+              "dAlphaDtPerMinute": 0.439455683682389
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 681.9900238034,
+              "dAlphaDtPerMinute": 0.345179990831281
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "multistepSchemes": {
+    "competingStrongG": {
+      "name": "competing-reactions-strong-G",
+      "alphaGrid": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85
+      ],
+      "runs": [
+        {
+          "id": "competing-beta-5",
+          "heatingRateKPerMinute": 5.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 504.9484039748,
+              "dAlphaDtPerMinute": 0.0101568981586624
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 522.7670814965,
+              "dAlphaDtPerMinute": 0.0185690353187646
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 534.0403972902,
+              "dAlphaDtPerMinute": 0.0260734408889031
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 542.549961598,
+              "dAlphaDtPerMinute": 0.0328235000567709
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 549.529024124,
+              "dAlphaDtPerMinute": 0.0388761058081393
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 555.5442242557,
+              "dAlphaDtPerMinute": 0.0442498136344315
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 560.9074544354,
+              "dAlphaDtPerMinute": 0.0489416952662855
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 565.8122030119,
+              "dAlphaDtPerMinute": 0.0529336658739322
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 570.3900843642,
+              "dAlphaDtPerMinute": 0.0561946169985496
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 574.7382637754,
+              "dAlphaDtPerMinute": 0.0586804247889752
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 578.9346602509,
+              "dAlphaDtPerMinute": 0.060332384405872
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 583.0477208096,
+              "dAlphaDtPerMinute": 0.0610739518799018
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 587.1441628183,
+              "dAlphaDtPerMinute": 0.0608052053850334
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 591.2970898526,
+              "dAlphaDtPerMinute": 0.0593936497001323
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 595.5974381452,
+              "dAlphaDtPerMinute": 0.0566583955214998
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 600.1747956806,
+              "dAlphaDtPerMinute": 0.0523410338094344
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 605.2444315258,
+              "dAlphaDtPerMinute": 0.046045805762591
+            }
+          ]
+        },
+        {
+          "id": "competing-beta-10",
+          "heatingRateKPerMinute": 10.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 522.0866248515,
+              "dAlphaDtPerMinute": 0.019128434663864
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 540.9959542104,
+              "dAlphaDtPerMinute": 0.0350337550995659
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 552.9330133587,
+              "dAlphaDtPerMinute": 0.0493122900972282
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 561.9202022987,
+              "dAlphaDtPerMinute": 0.0622461101815892
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 569.2705205113,
+              "dAlphaDtPerMinute": 0.0739334483299473
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 575.5874078238,
+              "dAlphaDtPerMinute": 0.0843995495003023
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 581.2029383073,
+              "dAlphaDtPerMinute": 0.0936287188283471
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 586.322858047,
+              "dAlphaDtPerMinute": 0.101575933681053
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 591.0868046263,
+              "dAlphaDtPerMinute": 0.108170737004689
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 595.5974367683,
+              "dAlphaDtPerMinute": 0.113316786139486
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 599.9365596373,
+              "dAlphaDtPerMinute": 0.116888416399583
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 604.1754197577,
+              "dAlphaDtPerMinute": 0.118723819173769
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 608.3827219537,
+              "dAlphaDtPerMinute": 0.118613479183822
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 612.6328928943,
+              "dAlphaDtPerMinute": 0.116281158895356
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 617.0175507271,
+              "dAlphaDtPerMinute": 0.111351244588375
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 621.6661720105,
+              "dAlphaDtPerMinute": 0.10328865387409
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 626.792626064,
+              "dAlphaDtPerMinute": 0.0912755460783683
+            }
+          ]
+        },
+        {
+          "id": "competing-beta-20",
+          "heatingRateKPerMinute": 20.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 540.2745774319,
+              "dAlphaDtPerMinute": 0.0360851511991948
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 560.2808355112,
+              "dAlphaDtPerMinute": 0.0664009244681976
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 572.8475184416,
+              "dAlphaDtPerMinute": 0.0939308086604188
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 582.2613880961,
+              "dAlphaDtPerMinute": 0.119153253324553
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 589.9231209244,
+              "dAlphaDtPerMinute": 0.142204824982684
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 596.4765984673,
+              "dAlphaDtPerMinute": 0.163088065962675
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 602.275974813,
+              "dAlphaDtPerMinute": 0.181730525729294
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 607.5403693569,
+              "dAlphaDtPerMinute": 0.198005473901652
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 612.4180534786,
+              "dAlphaDtPerMinute": 0.211737838969201
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 617.0175443851,
+              "dAlphaDtPerMinute": 0.222702444316855
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 621.4246969602,
+              "dAlphaDtPerMinute": 0.230615923844346
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 625.7135482873,
+              "dAlphaDtPerMinute": 0.23512204214582
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 629.9546413348,
+              "dAlphaDtPerMinute": 0.235767439852971
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 634.2234111465,
+              "dAlphaDtPerMinute": 0.2319619744776
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 638.6116112745,
+              "dAlphaDtPerMinute": 0.222910934382427
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 643.247705683,
+              "dAlphaDtPerMinute": 0.207490770352592
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 648.3425860904,
+              "dAlphaDtPerMinute": 0.183994622010261
+            }
+          ]
+        },
+        {
+          "id": "competing-beta-40",
+          "heatingRateKPerMinute": 40.0,
+          "points": [
+            {
+              "alpha": 0.05,
+              "temperatureK": 559.519537832,
+              "dAlphaDtPerMinute": 0.0683768005348352
+            },
+            {
+              "alpha": 0.1,
+              "temperatureK": 580.547729081,
+              "dAlphaDtPerMinute": 0.12698253964859
+            },
+            {
+              "alpha": 0.15,
+              "temperatureK": 593.6378174625,
+              "dAlphaDtPerMinute": 0.181131974401187
+            },
+            {
+              "alpha": 0.2,
+              "temperatureK": 603.3661430061,
+              "dAlphaDtPerMinute": 0.231474775277956
+            },
+            {
+              "alpha": 0.25,
+              "temperatureK": 611.228460044,
+              "dAlphaDtPerMinute": 0.278072660457808
+            },
+            {
+              "alpha": 0.3,
+              "temperatureK": 617.9118769938,
+              "dAlphaDtPerMinute": 0.320770636763551
+            },
+            {
+              "alpha": 0.35,
+              "temperatureK": 623.7937052439,
+              "dAlphaDtPerMinute": 0.359295850558597
+            },
+            {
+              "alpha": 0.4,
+              "temperatureK": 629.1067674979,
+              "dAlphaDtPerMinute": 0.393288540940468
+            },
+            {
+              "alpha": 0.45,
+              "temperatureK": 634.0079980043,
+              "dAlphaDtPerMinute": 0.422307517323134
+            },
+            {
+              "alpha": 0.5,
+              "temperatureK": 638.6116063057,
+              "dAlphaDtPerMinute": 0.445821796615614
+            },
+            {
+              "alpha": 0.55,
+              "temperatureK": 643.0072781287,
+              "dAlphaDtPerMinute": 0.463191195608769
+            },
+            {
+              "alpha": 0.6,
+              "temperatureK": 647.2716041482,
+              "dAlphaDtPerMinute": 0.473633844356292
+            },
+            {
+              "alpha": 0.65,
+              "temperatureK": 651.4767438133,
+              "dAlphaDtPerMinute": 0.476175068512811
+            },
+            {
+              "alpha": 0.7,
+              "temperatureK": 655.6989480852,
+              "dAlphaDtPerMinute": 0.469564787948183
+            },
+            {
+              "alpha": 0.75,
+              "temperatureK": 660.0299992467,
+              "dAlphaDtPerMinute": 0.452138293657043
+            },
+            {
+              "alpha": 0.8,
+              "temperatureK": 664.5973561421,
+              "dAlphaDtPerMinute": 0.421561394636352
+            },
+            {
+              "alpha": 0.85,
+              "temperatureK": 669.6092183776,
+              "dAlphaDtPerMinute": 0.374311473957534
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "noisyScenarioB": {
+    "name": "noisy-scenario-B-n3-sigma025K",
+    "sigmaK": 0.25,
+    "seed": 42026,
+    "alphaGrid": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85
+    ],
+    "expectedStarinkCounts": {
+      "REPORTABLE": 0,
+      "REPORTABLE_WITH_CAUTION": 17,
+      "CALCULATED_UNRELIABLE": 0,
+      "CALCULATION_REJECTED": 0,
+      "ci_zero": 0,
+      "hw_50": 0,
+      "low_r2": 0
+    },
+    "runs": [
+      {
+        "id": "noisyB-beta-5",
+        "heatingRateKPerMinute": 5.0,
+        "points": [
+          {
+            "alpha": 0.05,
+            "temperatureK": 499.98825293
+          },
+          {
+            "alpha": 0.1,
+            "temperatureK": 513.34583433
+          },
+          {
+            "alpha": 0.15,
+            "temperatureK": 521.78191013
+          },
+          {
+            "alpha": 0.2,
+            "temperatureK": 528.22298966
+          },
+          {
+            "alpha": 0.25,
+            "temperatureK": 533.40601101
+          },
+          {
+            "alpha": 0.3,
+            "temperatureK": 538.81730625
+          },
+          {
+            "alpha": 0.35,
+            "temperatureK": 542.72440006
+          },
+          {
+            "alpha": 0.4,
+            "temperatureK": 546.78289806
+          },
+          {
+            "alpha": 0.45,
+            "temperatureK": 551.10211168
+          },
+          {
+            "alpha": 0.5,
+            "temperatureK": 554.96863726
+          },
+          {
+            "alpha": 0.55,
+            "temperatureK": 558.60734271
+          },
+          {
+            "alpha": 0.6,
+            "temperatureK": 562.84762969
+          },
+          {
+            "alpha": 0.65,
+            "temperatureK": 566.54522116
+          },
+          {
+            "alpha": 0.7,
+            "temperatureK": 570.76008606
+          },
+          {
+            "alpha": 0.75,
+            "temperatureK": 575.46751474
+          },
+          {
+            "alpha": 0.8,
+            "temperatureK": 580.1642887
+          },
+          {
+            "alpha": 0.85,
+            "temperatureK": 585.82761858
+          }
+        ]
+      },
+      {
+        "id": "noisyB-beta-10",
+        "heatingRateKPerMinute": 10.0,
+        "points": [
+          {
+            "alpha": 0.05,
+            "temperatureK": 512.92670005
+          },
+          {
+            "alpha": 0.1,
+            "temperatureK": 525.97001524
+          },
+          {
+            "alpha": 0.15,
+            "temperatureK": 535.34622287
+          },
+          {
+            "alpha": 0.2,
+            "temperatureK": 541.93136678
+          },
+          {
+            "alpha": 0.25,
+            "temperatureK": 547.63395097
+          },
+          {
+            "alpha": 0.3,
+            "temperatureK": 552.49339691
+          },
+          {
+            "alpha": 0.35,
+            "temperatureK": 557.29472349
+          },
+          {
+            "alpha": 0.4,
+            "temperatureK": 561.07566629
+          },
+          {
+            "alpha": 0.45,
+            "temperatureK": 565.74288892
+          },
+          {
+            "alpha": 0.5,
+            "temperatureK": 569.17005548
+          },
+          {
+            "alpha": 0.55,
+            "temperatureK": 573.33502617
+          },
+          {
+            "alpha": 0.6,
+            "temperatureK": 577.31598876
+          },
+          {
+            "alpha": 0.65,
+            "temperatureK": 581.36615316
+          },
+          {
+            "alpha": 0.7,
+            "temperatureK": 585.39567056
+          },
+          {
+            "alpha": 0.75,
+            "temperatureK": 589.79082024
+          },
+          {
+            "alpha": 0.8,
+            "temperatureK": 595.43071958
+          },
+          {
+            "alpha": 0.85,
+            "temperatureK": 600.85797203
+          }
+        ]
+      },
+      {
+        "id": "noisyB-beta-20",
+        "heatingRateKPerMinute": 20.0,
+        "points": [
+          {
+            "alpha": 0.05,
+            "temperatureK": 525.52240304
+          },
+          {
+            "alpha": 0.1,
+            "temperatureK": 540.04061128
+          },
+          {
+            "alpha": 0.15,
+            "temperatureK": 549.57287075
+          },
+          {
+            "alpha": 0.2,
+            "temperatureK": 556.6494391
+          },
+          {
+            "alpha": 0.25,
+            "temperatureK": 562.60520771
+          },
+          {
+            "alpha": 0.3,
+            "temperatureK": 567.59313635
+          },
+          {
+            "alpha": 0.35,
+            "temperatureK": 572.71856438
+          },
+          {
+            "alpha": 0.4,
+            "temperatureK": 576.53307512
+          },
+          {
+            "alpha": 0.45,
+            "temperatureK": 580.87972279
+          },
+          {
+            "alpha": 0.5,
+            "temperatureK": 584.67497656
+          },
+          {
+            "alpha": 0.55,
+            "temperatureK": 588.87177149
+          },
+          {
+            "alpha": 0.6,
+            "temperatureK": 592.97081688
+          },
+          {
+            "alpha": 0.65,
+            "temperatureK": 597.44585557
+          },
+          {
+            "alpha": 0.7,
+            "temperatureK": 601.74562147
+          },
+          {
+            "alpha": 0.75,
+            "temperatureK": 605.8740473
+          },
+          {
+            "alpha": 0.8,
+            "temperatureK": 611.28641417
+          },
+          {
+            "alpha": 0.85,
+            "temperatureK": 616.54309098
+          }
+        ]
+      }
+    ]
+  }
+}

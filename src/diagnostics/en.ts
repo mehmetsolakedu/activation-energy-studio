@@ -115,6 +115,11 @@ const COPY: Readonly<Record<string, DiagnosticCopy>> = {
     risk: 'A point estimate whose confidence interval crosses zero is statistically indistinguishable from a zero or reversed barrier despite any high point R².',
     action: 'Add independent heating rates over a wider span and inspect data quality before treating the estimate as reportable.',
   },
+  ACTIVATION_ENERGY_CI_HALF_WIDTH_EXCEEDED: {
+    problem: 'The 95% regression confidence-interval relative half-width exceeds the configured precision limit (default 50% of apparent Ea).',
+    risk: 'Even when the confidence interval excludes zero, an interval whose half-width exceeds 50% of apparent Ea leaves the barrier poorly constrained for quantitative reporting.',
+    action: 'Add independent heating rates over a wider span or improve data quality before treating the estimate as reportable.',
+  },
   FRIEDMAN_NUMERICAL_DERIVATIVE: {
     problem: 'The Friedman method uses a numerical derivative.',
     risk: 'Differentiation amplifies noise and can increase apparent-Ea scatter.',

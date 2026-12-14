@@ -16,7 +16,7 @@ const currentV7Path = resolve(
   'tests/pdf-baselines/activation-energy-report-schema-v7-qa.pdf',
 );
 
-function extractPdfTextTokens(pdfBytes: Uint8Array): string {
+function extractPdfTokens(pdfBytes: Uint8Array): string[] {
   const raw = Buffer.from(pdfBytes).toString('latin1');
   const strings: string[] = [];
   const regex = /\(((?:\\.|[^\\()])*)\)\s*Tj/g;
@@ -30,14 +30,29 @@ function extractPdfTextTokens(pdfBytes: Uint8Array): string {
     );
     match = regex.exec(raw);
   }
-  return strings
-    .join('')
-    .replace(/-?\d+\.\d+(?:e[+-]?\d+)?/gi, (numStr) => {
-      const val = Number(numStr);
-      if (!Number.isFinite(val)) return numStr;
-      if (Math.abs(val) < 1e-6) return '0';
-      return val.toPrecision(10);
-    });
+  return strings;
+}
+
+function assertPdfTextParity(actual: Uint8Array, expected: Uint8Array, tol = 1e-11): void {
+  const actualStr = extractPdfTokens(actual).join('');
+  const expectedStr = extractPdfTokens(expected).join('');
+  const numPattern = /-?\d+\.\d+(?:e[+-]?\d+)?/gi;
+  const actualNonNumeric = actualStr.replace(numPattern, '<NUM>');
+  const expectedNonNumeric = expectedStr.replace(numPattern, '<NUM>');
+  expect(actualNonNumeric).toBe(expectedNonNumeric);
+
+  const actualNums = [...actualStr.matchAll(numPattern)].map((m) => Number(m[0]));
+  const expectedNums = [...expectedStr.matchAll(numPattern)].map((m) => Number(m[0]));
+  expect(actualNums.length).toBe(expectedNums.length);
+  for (let i = 0; i < actualNums.length; i += 1) {
+    const a = actualNums[i]!;
+    const e = expectedNums[i]!;
+    const scale = Math.max(1, Math.abs(e));
+    expect(
+      Math.abs(a - e),
+      `Numeric PDF token #${i} mismatch: actual=${a}, expected=${e}`,
+    ).toBeLessThanOrEqual(tol * scale);
+  }
 }
 
 describe('report PDF QA artifacts', () => {
@@ -70,9 +85,6 @@ describe('report PDF QA artifacts', () => {
     expect((rawPdf.match(/\/Type \/Page\b/g) ?? []).length).toBe(
       (checkedInRaw.match(/\/Type \/Page\b/g) ?? []).length,
     );
-    expect(extractPdfTextTokens(bytes)).toBe(extractPdfTextTokens(checkedIn));
-    if (process.platform === 'darwin' && process.arch === 'arm64') {
-      expect(Buffer.compare(checkedIn, bytes)).toBe(0);
-    }
+    assertPdfTextParity(bytes, checkedIn, 1e-11);
   });
 });

@@ -2,6 +2,19 @@
 
 All notable user-facing changes are recorded here.
 
+## 0.4.2 — 2026-12-14
+
+### Added and Improved
+
+- Added the configurable relative 95% confidence-interval half-width precision gate (`maximumRelativeHalfWidth`, default `0.50`, emitting `ACTIVATION_ENERGY_CI_HALF_WIDTH_EXCEEDED`) on top of `ACTIVATION_ENERGY_CI_INCLUDES_NONPOSITIVE`, so apparent activation-energy estimates whose 95% CI half-width exceeds 50% of apparent `Ea` (requiring `R^2 >= 0.998454` at `df = 1`) are classified as `CALCULATED_UNRELIABLE`.
+- Recorded `maximumRelativeHalfWidth` in Expert-mode settings and in `reproducibility.configuration` of exported `project-report/v7` JSON reports while keeping schema backwards compatibility with earlier `v7` files.
+- Expanded automated validation across eight solid-state kinetic models (`F1`, `F2`, `A2`, `A3`, `R2`, `R3`, `D3`, `Bna`), multistep parallel/consecutive/competing ODE schemes, noisy Scenario B (`0.1–0.5 K`), Monte Carlo `Delta_rel` threshold robustness, measurement-noise/outlier/sampling-interval/numerical-differentiation benchmarks, and direct quantitative benchmarking against `pICNIK 1.1.4`.
+- Added cross-OS continuous-integration verification on both `ubuntu-latest` and `windows-latest` (including headless Windows browser verification) alongside macOS three-engine offline verification.
+
+### Preserved
+
+- Retained `release/v0.4.1/`, `release/v0.4.0/`, `release/v0.3.2/` (Zenodo DOI `10.5281/zenodo.21921403`), and earlier versioned packages as immutable historical archives.
+
 ## 0.4.1 — 2026-11-23
 
 ### Added and Improved

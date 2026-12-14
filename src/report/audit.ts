@@ -28,6 +28,7 @@ import {
   type StageWindow,
 } from '../integration';
 import {
+  DEFAULT_MAXIMUM_RELATIVE_HALF_WIDTH,
   assessScientificDisposition,
   type ScientificDisposition,
 } from '../product/disposition';
@@ -56,6 +57,7 @@ export interface ReportAnalysisConfiguration {
   methods?: readonly MethodName[];
   includeKissinger?: boolean;
   minR2Warning?: number;
+  maximumRelativeHalfWidth?: number;
 }
 
 export interface ReportGenerationInput {
@@ -261,6 +263,7 @@ export interface ReportReproducibility {
     selectedMethods: MethodName[];
     includeKissinger: boolean;
     minR2Warning: number;
+    maximumRelativeHalfWidth: number;
     stageWindowCelsius: readonly [number, number] | null;
   };
   inputTables: ReportInputTable[];
@@ -472,6 +475,9 @@ export function buildScientificResultRows(
     ...(configuration?.minR2Warning === undefined
       ? {}
       : { minimumReportableR2: configuration.minR2Warning }),
+    ...(configuration?.maximumRelativeHalfWidth === undefined
+      ? {}
+      : { maximumRelativeHalfWidth: configuration.maximumRelativeHalfWidth }),
   });
   const dispositionByResultId = new Map(
     [
@@ -921,6 +927,9 @@ export function buildReportReproducibility(
       includeKissinger:
         input?.analysisConfiguration?.includeKissinger ?? Boolean(analysis.kissinger),
       minR2Warning: input?.analysisConfiguration?.minR2Warning ?? 0.98,
+      maximumRelativeHalfWidth:
+        input?.analysisConfiguration?.maximumRelativeHalfWidth
+        ?? DEFAULT_MAXIMUM_RELATIVE_HALF_WIDTH,
       stageWindowCelsius: input?.stageWindow
         ? [input.stageWindow.startCelsius, input.stageWindow.endCelsius]
         : null,

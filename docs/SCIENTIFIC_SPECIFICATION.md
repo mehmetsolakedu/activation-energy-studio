@@ -1,6 +1,6 @@
 # Scientific Computation Specification (`activation-energy-core/v3`)
 
-This specification defines the mathematical formulations, input validation rules, numerical differentiation, regression conditioning, and reproducibility schema implemented in Activation Energy Studio version 0.4.1 (`activation-energy-core/v3` and report schema `activation-energy-studio/project-report/v7`). Historical release packages (`v0.2.0` through `v0.4.0`) remain preserved under their original manifests.
+This specification defines the mathematical formulations, input validation rules, numerical differentiation, regression conditioning, and reproducibility schema implemented in Activation Energy Studio version 0.4.2 (`activation-energy-core/v3` and report schema `activation-energy-studio/project-report/v7`). Historical release packages (`v0.2.0` through `v0.4.1`) remain preserved under their original manifests.
 
 ## 1. Supported files and bounded ingestion
 
@@ -20,7 +20,7 @@ At each target conversion `alpha`, every retained run must contribute a finite `
 
 Ordinary least squares (OLS) is evaluated with centered, scale-conditioned arithmetic and compensated summation. Regressions failing the versioned inverse-temperature spread floor or producing non-finite quantities are rejected.
 
-Two-sided 95% slope and apparent activation-energy confidence intervals use exact Student-`t` critical quantiles for `df = n - 2`. Whenever a two-sided 95% confidence interval reaches or crosses zero apparent activation energy (`ACTIVATION_ENERGY_CI_INCLUDES_NONPOSITIVE`), the estimate is classified as `CALCULATED_UNRELIABLE`. Whenever relative profile variation across conversion reaches 10% or more (`POSSIBLE_MULTISTEP_EA_VARIATION` or `MULTISTEP_EA_VARIATION`), cumulative integral methods (`FWO`, `KAS`, and `Starink`) attach `INTEGRAL_METHOD_VARIABLE_EA_BIAS` recommending comparison against differential `Friedman` or small-interval incremental integration.
+Two-sided 95% slope and apparent activation-energy confidence intervals use exact Student-`t` critical quantiles for `df = n - 2`. Whenever a two-sided 95% confidence interval reaches or crosses zero apparent activation energy (`ACTIVATION_ENERGY_CI_INCLUDES_NONPOSITIVE`), or its relative half-width `h_rel = halfWidth95 / |Ea|` exceeds the configured precision limit `maximumRelativeHalfWidth` (default `0.50`, i.e., `50%`, emitting `ACTIVATION_ENERGY_CI_HALF_WIDTH_EXCEEDED`; at `df = 1`, `h_rel <= 0.50` requires `R^2 >= 0.998454`), the estimate is classified as `CALCULATED_UNRELIABLE`. Whenever relative profile variation across conversion reaches 10% or more (`POSSIBLE_MULTISTEP_EA_VARIATION` or `MULTISTEP_EA_VARIATION`), cumulative integral methods (`FWO`, `KAS`, and `Starink`) attach `INTEGRAL_METHOD_VARIABLE_EA_BIAS` recommending comparison against differential `Friedman` or small-interval incremental integration.
 
 ## 5. Method equations and nonpositive estimates
 
